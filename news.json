@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "work": "まどか☆マギカ",
+   "date": "2026-11-29",
+   "text": "パズドラとのコラボが11月27日に始まり、新衣装のまどかとほむららが登場した。",
+   "url": "http://home.kingsoft.jp/news/ent/nijimen/668857.html"
+  },
+  {
+   "work": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+   "date": "2026-11-28",
+   "text": "第9話「魔女と婚礼の祝祭」のあらすじと先行カットが公開され、11月30日に放送される。",
+   "url": "https://moca-news.net/artdisp.php?artid=202611280800a00"
+  },
+  {
+   "work": "薬屋のひとりごと 第3期",
+   "date": "2026-11-28",
+   "text": "第58話「西都」の予告映像が公開され、12月4日23時15分から放送される。",
+   "url": "https://www.youtube.com/watch?v=Tt3BaH8PbJs"
+  },
+  {
+   "work": "バーテックスフォース",
+   "date": "2026-11-28",
+   "text": "Blu-ray＆DVD第2巻のジャケットイラストが公開され、高村和宏監督の描き下ろしとなった。",
+   "url": "https://www.aniplex.co.jp/lineup/vertexforce/news/detail/?id=71800"
+  },
+  {
+   "work": "魔法騎士レイアース",
+   "date": "2026-11-28",
+   "text": "第9話「叶わぬ望み」のあらすじと先行カットが公開され、12月2日に放送される。",
+   "url": "https://www.oricon.co.jp/news/2495490/full/"
+  },
+  {
+   "work": "魔法少女育成計画restart",
+   "date": "2026-11-28",
+   "text": "第9話のあらすじと先行カットが公開され、11月30日に放送される。",
+   "url": "https://moca-news.net/artdisp.php?artid=202611280000a11"
+  },
+  {
+   "work": "名探偵プリキュア！",
+   "date": "2026-11-28",
+   "text": "11月29日放送の第43話「私の相棒」のあらすじと先行場面カットが到着した。",
+   "url": "https://news.mynavi.jp/article/20261128-5423756/"
+  },
+  {
    "work": "らんま1/2 第3期",
    "date": "2026-11-27",
    "text": "第33話「良牙 家に帰る」のあらすじと先行カットが公開され、初のアニメ化エピソードとなる。",
@@ -19,12 +61,6 @@
    "url": "https://prtimes.jp/main/html/rd/p/000009909.000014827.html"
   },
   {
-   "work": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-   "date": "2026-11-27",
-   "text": "第9話「魔女と婚礼の祝祭」のあらすじと先行カットが公開された。",
-   "url": "https://eeo.today/media/2026/11/27/416644/"
-  },
-  {
    "work": "スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE",
    "date": "2026-11-27",
    "text": "第11話「スケアリー モンスターズ その③」がNetflixで世界独占先行配信された。",
@@ -37,16 +73,28 @@
    "url": "https://prtimes.jp/main/html/rd/p/000003992.000013640.html"
   },
   {
-   "work": "薬屋のひとりごと 第3期",
-   "date": "2026-11-26",
-   "text": "第57話「積み重なる問題」のあらすじと先行カットが公開され、壬氏の奥方選びや危険な薬の謎が描かれる。",
-   "url": "https://www.oricon.co.jp/news/2495440/full/"
+   "work": "おそ松さん",
+   "date": "2026-11-27",
+   "text": "ファンクラブ会員証の発送が始まり、10月末までの入会者が対象となった。",
+   "url": "https://a02ccf7b4b14b85f6064457c6091f4aa.cdnext.stream.ne.jp/news/?page=1"
   },
   {
-   "work": "まどか☆マギカ",
-   "date": "2026-11-26",
-   "text": "パズドラとのコラボが11月27日から開催され、新衣装のまどかとほむらが登場する。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/668857"
+   "work": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
+   "date": "2026-11-27",
+   "text": "第9話「休めない夏休み」の先行カットが公開され、12月1日に放送される。",
+   "url": "https://realsound.jp/movie/2026/11/post-2597154.html"
+  },
+  {
+   "work": "セーラームーン",
+   "date": "2026-11-27",
+   "text": "体験型シアター第3期の特典として10戦士とタキシード仮面のオーロラポスター配布などが発表された。",
+   "url": "https://www.okinawatimes.co.jp/articles/-/1975886"
+  },
+  {
+   "work": "世界最強の魔女、始めました",
+   "date": "2026-11-27",
+   "text": "OP「影響力∞アイドル」のローナ・ハーミット版が12月3日にデジタルリリースされることが決まった。",
+   "url": "https://news.ponycanyon.co.jp/2026/11/128256"
   },
   {
    "work": "生徒会にも穴はある！",
@@ -83,12 +131,6 @@
    "date": "2026-11-26",
    "text": "第22話「ワンダーフォーゲル」の先行カットと予告映像が公開された。",
    "url": "https://news.yahoo.co.jp/articles/8b8a69159e6c0267bbdc04e0cb295cdf9d7b6e7b"
-  },
-  {
-   "work": "バーテックスフォース",
-   "date": "2026-11-26",
-   "text": "沖縄アニメーションフェスティバル2027で1月31日にステージ開催が決定した。",
-   "url": "https://www.aniplex.co.jp/news/detail/?id=71610"
   },
   {
    "work": "葬送のフリーレン",
@@ -133,6 +175,30 @@
    "url": "https://ehon.kadokawa.co.jp/pandorobo/news/entry-17011.html"
   },
   {
+   "work": "とある暗部の少女共棲",
+   "date": "2026-11-25",
+   "text": "第8話「作戦」のあらすじと先行カットが公開され、11月27日に放送される。",
+   "url": "https://moca-news.net/artdisp.php?artid=202611250000a00"
+  },
+  {
+   "work": "ボカロ",
+   "date": "2026-11-25",
+   "text": "奏「きみが死んでから！」がニコニコVOCALOID SONGS TOP20で首位デビューした。",
+   "url": "https://www.billboard-japan.com/d_news/detail/167730"
+  },
+  {
+   "work": "Free!",
+   "date": "2026-11-25",
+   "text": "京アニショップで劇場版「Free!-the Final Stroke- －POP STYLE－」新商品24点の予約が始まった。",
+   "url": "https://kyoanishop.com/view/news/20261125170237"
+  },
+  {
+   "work": "SAO",
+   "date": "2026-11-25",
+   "text": "GiGO4店舗で描き下ろしグッズのポップアップが開催され、11月28日から12月13日まで実施される。",
+   "url": "https://www.sankei.com/pressrelease/prtimes/DO4N5ABM2FJTVIWJJDWTI6BI6I/"
+  },
+  {
    "work": "FX戦士くるみちゃん",
    "date": "2026-11-24",
    "text": "第9話「上限金利でお願いね▽」のあらすじと先行カットが公開され、芽吹が100万円の借金を懇願する。",
@@ -163,12 +229,6 @@
    "url": "https://eeo.today/media/2026/11/24/415444/"
   },
   {
-   "work": "とある暗部の少女共棲",
-   "date": "2026-11-24",
-   "text": "第8話「作戦」のあらすじと先行カットが公開され、捕らわれた華野を助けるためアイテムが再始動する。",
-   "url": "https://eeo.today/media/2026/11/24/415387/"
-  },
-  {
    "work": "エヴァンゲリオン",
    "date": "2026-11-24",
    "text": "中国マクドナルドとのコラボが発表され、12月2日から変形トイや限定グッズが登場する。",
@@ -197,12 +257,6 @@
    "date": "2026-11-24",
    "text": "新章「エピソード オブ サバナクロー」のペイオフPVと場面カットが公開され、EDはサバナクロー寮の「DIADEM」に決定。",
    "url": "https://natalie.mu/comic/news/699401"
-  },
-  {
-   "work": "おそ松さん",
-   "date": "2026-11-24",
-   "text": "ファンクラブ会報掲載イラストを使用したグッズの発売が決定した。",
-   "url": "https://osomatsusan-fc.com/news/"
   },
   {
    "work": "Fate",
@@ -271,16 +325,16 @@
    "url": "https://anihk.com/ja/news/haikyu-dumpster-battle-taiwan-november-2026-rerelease"
   },
   {
+   "work": "わたしの幸せな結婚 特別篇",
+   "date": "2026-11-22",
+   "text": "「いい夫婦の日」に原作者と声優が美世と清霞の結婚を祝福し、書き下ろしショートストーリーも公開された。",
+   "url": "https://natalie.mu/comic/news/699159"
+  },
+  {
    "work": "メイドインアビス",
    "date": "2026-11-21",
    "text": "劇場グッズの一般予約が11月18日から始まり、新規ビジュアルのアクスタや缶バッジが並んだ。",
    "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000664479/"
-  },
-  {
-   "work": "魔法騎士レイアース",
-   "date": "2026-11-21",
-   "text": "第8話「真の魔法騎士」のあらすじと先行カットが公開され、最後の魔神が眠る火山へ光たちが向かう。",
-   "url": "https://www.toonippo.co.jp/articles/-/2408422"
   },
   {
    "work": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
@@ -293,12 +347,6 @@
    "date": "2026-11-21",
    "text": "映画『DEAD APPLE』が12月25日から全国30館で復刻上映され、来場者特典が発表された。",
    "url": "https://news.nicovideo.jp/watch/nw20019002"
-  },
-  {
-   "work": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
-   "date": "2026-11-20",
-   "text": "第8話「剣鬼の魔剣」の先行カットが公開され、ニアと剣鬼アスマが激突する。",
-   "url": "https://realsound.jp/movie/2026/11/post-2590331.html"
   },
   {
    "work": "獣王武神ダンデヴァイン",
@@ -397,12 +445,6 @@
    "url": "http://www.excite.co.jp/news/article/pashplus_EXCITE_503556/"
   },
   {
-   "work": "セーラームーン",
-   "date": "2026-11-18",
-   "text": "USJコラボのオリジナルフードと新作・リバイバルグッズの追加情報が発表された。",
-   "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000662079/"
-  },
-  {
    "work": "千歳くんはラムネ瓶のなか 第2クール",
    "date": "2026-11-18",
    "text": "原作小説10巻が発売、約2年3か月ぶりの本編新刊。",
@@ -481,5 +523,5 @@
    "url": "https://prtimes.jp/main/html/rd/p/000000642.000080650.html"
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
