@@ -211,9 +211,9 @@
         <span><span class="t">2026秋アニメ投票</span><span class="s">今期の視聴アニメ投票</span></span>
         <span class="arrow">›</span>
       </a>
-      <a class="card" id="winterVoteCard" href="https://shinsuteweb.github.io/shin-onestep-AnimeVote4/" hidden>
+      <a class="card" id="winterVoteCard" href="https://shinsuteweb.github.io/shin-onestep-AnimeVote4/">
         <span class="icon">❄️</span>
-        <span><span class="t">2027冬アニメ投票</span><span class="s">来期の視聴アニメ投票（検証中）</span></span>
+        <span><span class="t">2027冬アニメ投票</span><span class="s">来期の視聴アニメ投票</span></span>
         <span class="arrow">›</span>
       </a>
 
@@ -759,10 +759,10 @@
     try { var j = JSON.parse(localStorage.getItem(NAME_KEY) || "null"); return (j && j.name) ? j.name : null; }
     catch (e) { return null; }
   }
-  // 2027冬アニメ投票のカードは検証中につき、あんちゃん本人の端末（登録名が「あんちゃん」）にだけ出す
+  // 2027冬アニメ投票のカードは全員に公開（2026-12-01公開）
   function updateWinterVoteCard(){
     var c = document.getElementById("winterVoteCard");
-    if (c) c.hidden = (getViewName() !== "あんちゃん");
+    if (c) c.hidden = false;
   }
   function setMyName(n){ try { localStorage.setItem(NAME_KEY, JSON.stringify({ name: n })); } catch (e) {} }
   function clearMyName(){ try { localStorage.removeItem(NAME_KEY); } catch (e) {} }
