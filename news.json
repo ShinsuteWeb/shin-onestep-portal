@@ -2,15 +2,93 @@
  "items": [
   {
    "work": "まどか☆マギカ",
-   "date": "2026-11-29",
-   "text": "パズドラとのコラボが11月27日に始まり、新衣装のまどかとほむららが登場した。",
-   "url": "http://home.kingsoft.jp/news/ent/nijimen/668857.html"
+   "date": "2026-11-30",
+   "text": "『まどドラ』でクリスマス大感謝祭が始まり、限定★5百江なぎさ（クリスマス）が登場した。",
+   "url": "https://home.kingsoft.jp/news/pr/atpress/654162.html"
   },
   {
    "work": "ポケモン",
-   "date": "2026-11-29",
-   "text": "アニポケ第160話「ユメコとロイの歌」のあらすじと先行場面カットが解禁され、12月4日に放送される。",
-   "url": "https://www.47news.jp/15302703.html"
+   "date": "2026-11-30",
+   "text": "思い出をステッカーで記録するWEBサービス『ポケぺた』が本日リリースされた。",
+   "url": "https://gamebiz.jp/news/436100"
+  },
+  {
+   "work": "フールナイト",
+   "date": "2026-11-30",
+   "text": "原作コミック第14巻が11月30日に発売され、初めて語られるヨミコの過去が描かれる。",
+   "url": "https://natalie.mu/comic/news/695602"
+  },
+  {
+   "work": "スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE",
+   "date": "2026-11-30",
+   "text": "第11話「スケアリー モンスターズ その③」のあらすじと場面カットが公開され、名場面投稿キャンペーンも始まった。",
+   "url": "http://www.excite.co.jp/news/article/animageplus_anime_68370/"
+  },
+  {
+   "work": "ちいかわ",
+   "date": "2026-11-30",
+   "text": "9巻発売を記念したフラッシュ広告が11月30日から東京・新宿駅に1週間掲出される。",
+   "url": "https://prtimes.jp/main/html/rd/p/000009232.000001719.html"
+  },
+  {
+   "work": "負けヒロインが多すぎる！",
+   "date": "2026-11-30",
+   "text": "「まるくじ」でゴシック＆ロリータ衣装の描き下ろしグッズくじが11月30日から販売開始。",
+   "url": "https://www.instagram.com/p/DgW7kfvEqH-/"
+  },
+  {
+   "work": "とある暗部の少女共棲",
+   "date": "2026-11-30",
+   "text": "第9話「救出」のあらすじと先行カットが公開された。",
+   "url": "https://eeo.today/media/2026/11/30/417181/"
+  },
+  {
+   "work": "FX戦士くるみちゃん",
+   "date": "2026-11-30",
+   "text": "第10話「もしかして、ここが天井？」のあらすじと先行カットが公開された。",
+   "url": "https://eeo.today/media/2026/11/30/417246/"
+  },
+  {
+   "work": "探偵はもう、死んでいる。Season2",
+   "date": "2026-11-30",
+   "text": "第9話「探偵代行」のあらすじと先行カットが公開され、12月2日に放送される。",
+   "url": "https://thetv.jp/news/detail/1462727/"
+  },
+  {
+   "work": "鬼滅の刃",
+   "date": "2026-11-30",
+   "text": "『城とドラゴン』との初コラボイベントが11月30日19時から始まり、炭治郎と義勇が登場する。",
+   "url": "https://japan.zdnet.com/release/31228252/"
+  },
+  {
+   "work": "ゴールデンカムイ",
+   "date": "2026-11-30",
+   "text": "実写ドラマ『樺太追跡編』の主題歌がB'z「風ハ刃」に決まり、特報映像が公開された。",
+   "url": "https://thetv.jp/news/detail/1461859/"
+  },
+  {
+   "work": "千歳くんはラムネ瓶のなか 第2クール",
+   "date": "2026-11-30",
+   "text": "第21話「ハートに火を点けて」のあらすじと先行カットが公開され、陽とチームメイトの亀裂が描かれる。",
+   "url": "https://eeo.today/media/2026/11/30/417189/"
+  },
+  {
+   "work": "呪術廻戦",
+   "date": "2026-11-30",
+   "text": "『ファントムパレード』で期間限定キャラピックアップガチャ第4弾が本日15時から始まった。",
+   "url": "https://gamebiz.jp/news/436082"
+  },
+  {
+   "work": "龍が如く",
+   "date": "2026-11-30",
+   "text": "『龍が如く ONLINE』で新LR青木遼らが登場するスナイプガチャが11月30日から開催。",
+   "url": "https://ryu.sega-online.jp/news/5676/"
+  },
+  {
+   "work": "桃源暗鬼 ～日光・華厳の滝編～",
+   "date": "2026-11-30",
+   "text": "『桃源暗鬼』～日光・華厳の滝編～のオリジナルサウンドトラックが2027年2月24日に発売決定した。",
+   "url": "http://www.excite.co.jp/news/article/lisani_0000323250/"
   },
   {
    "work": "ドラゴンボール超 ビルス",
@@ -29,6 +107,24 @@
    "date": "2026-11-29",
    "text": "ゴルドライオスの「THE合体」と「MODEROID」が12月に発売されることが発表された。",
    "url": "https://hjweb.jp/article/2901871/"
+  },
+  {
+   "work": "生徒会にも穴はある！",
+   "date": "2026-11-29",
+   "text": "特番のプレゼント＆キャンペーンがアニプレックスから発表された。",
+   "url": "https://news.aniplex.co.jp/detail.html?id=71804"
+  },
+  {
+   "work": "#ゾンビさがしてます",
+   "date": "2026-11-29",
+   "text": "第8話で新キャラ・ゾン子（CV：乾夏寧）が登場し、メインビジュアルとED映像がゾン子入りの新バージョンになった。",
+   "url": "https://anisongs.jp/news/2026-11-29-zommasu-episode8-new-character-zomko-cast-comment-new-visual"
+  },
+  {
+   "work": "ウマ娘 プリティーダービー",
+   "date": "2026-11-29",
+   "text": "「ぱかライブTV #9」でデュランダルらクリスマス衣装登場と新イベント開催を発表。",
+   "url": "https://umamusume.jp/news/detail?id=3587"
   },
   {
    "work": "どうも、好きな人に惚れ薬を依頼された魔女です。",
@@ -67,10 +163,16 @@
    "url": "https://news.mynavi.jp/article/20261128-5423756/"
   },
   {
-   "work": "フールナイト",
+   "work": "葬送のフリーレン",
    "date": "2026-11-28",
-   "text": "配信記念のストリート転花ピアノ展スペシャルトークショーが開催され、内山昂輝らが登壇したレポートが到着した。",
-   "url": "https://v-storage.jp/anime/etc-anime/291902/"
+   "text": "JR東日本とのコラボ『勇者一行トーホク旅の記録』が始まり、東北の旅を描く。",
+   "url": "https://www.instagram.com/p/DgQ--GECBgk/"
+  },
+  {
+   "work": "仮面ライダーマイス",
+   "date": "2026-11-28",
+   "text": "第12話『駆けろ麒麟 呼べよ稲妻』のあらすじと場面写真が公開され、マイスが稲妻をまとう新姿に変身。",
+   "url": "https://www.oricon.co.jp/news/2495847/full/"
   },
   {
    "work": "らんま1/2 第3期",
@@ -83,12 +185,6 @@
    "date": "2026-11-27",
    "text": "第34話「二人の逸材」のあらすじと先行カットが公開された。",
    "url": "https://prtimes.jp/main/html/rd/p/000009909.000014827.html"
-  },
-  {
-   "work": "スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE",
-   "date": "2026-11-27",
-   "text": "第11話「スケアリー モンスターズ その③」がNetflixで世界独占先行配信された。",
-   "url": "https://sfcrowsnest.info/steel-ball-run-episode-11-frightening-monsters-part-3-netflix/"
   },
   {
    "work": "うる星やつら",
@@ -121,12 +217,6 @@
    "url": "https://news.ponycanyon.co.jp/2026/11/128256"
   },
   {
-   "work": "生徒会にも穴はある！",
-   "date": "2026-11-27",
-   "text": "池袋駅でED『ぴ』のノンクレジット映像が11月23日から掲出され、コミックス14巻が12月17日に発売される。",
-   "url": "https://prtimes.jp/main/html/rd/p/000009204.000001719.html"
-  },
-  {
    "work": "天は赤い河のほとり",
    "date": "2026-11-27",
    "text": "12月1日放送の第22話『湧き起こる戦火』のあらすじと先行カットが公開され、しまむらでの新グッズ発売も決定した。",
@@ -145,40 +235,22 @@
    "url": "https://dtimes.jp/post-1480145/"
   },
   {
-   "work": "ちいかわ",
-   "date": "2026-11-26",
-   "text": "新グッズ「ちいかわクリニック」第1弾が11月27日発売と発表された。",
-   "url": "https://www.asahi.com/and/entertainment/17081530"
-  },
-  {
    "work": "ホテル・インヒューマンズ 第2期",
    "date": "2026-11-26",
    "text": "第22話「ワンダーフォーゲル」の先行カットと予告映像が公開された。",
    "url": "https://news.yahoo.co.jp/articles/8b8a69159e6c0267bbdc04e0cb295cdf9d7b6e7b"
   },
   {
-   "work": "#ゾンビさがしてます",
+   "work": "僕のヒーローアカデミア",
    "date": "2026-11-26",
-   "text": "11月28日放送の第8話「ゾン子さがしてます」のあらすじと先行場面カットが公開された。",
-   "url": "https://moca-news.net/artdisp.php?artid=202611260000a02"
-  },
-  {
-   "work": "葬送のフリーレン",
-   "date": "2026-11-25",
-   "text": "スピンオフ『葬送のフリーレン 別譚』の短期集中連載が12月2日発売の週刊少年サンデーで始まる。",
-   "url": "https://www.toonippo.co.jp/articles/-/2410112"
+   "text": "「ヒロアカUR」新シーズン「Plus Ultra Season」開幕、耳郎響香が参戦。",
+   "url": "https://prtimes.jp/main/html/rd/p/000002393.000051316.html"
   },
   {
    "work": "東京リベンジャーズ 三天戦争編",
    "date": "2026-11-25",
    "text": "第59話「Gangster」のあらすじと先行カットが公開され、ついに三天戦争が幕を開ける。",
    "url": "https://news.ponycanyon.co.jp/2026/11/128171"
-  },
-  {
-   "work": "負けヒロインが多すぎる！",
-   "date": "2026-11-25",
-   "text": "「このライトノベルがすごい！2027」で総合部門第1位を獲得し殿堂入りした。",
-   "url": "https://news.yahoo.co.jp/articles/8432c4f7da3b3ff04e2b10b662a3277f6cd42e79"
   },
   {
    "work": "ケロロ軍曹☆",
@@ -203,12 +275,6 @@
    "date": "2026-11-25",
    "text": "描き下ろしグッズが当たるオンラインくじ「くじ引き堂」が登場した。",
    "url": "https://ehon.kadokawa.co.jp/pandorobo/news/entry-17011.html"
-  },
-  {
-   "work": "とある暗部の少女共棲",
-   "date": "2026-11-25",
-   "text": "第8話「作戦」のあらすじと先行カットが公開され、11月27日に放送される。",
-   "url": "https://moca-news.net/artdisp.php?artid=202611250000a00"
   },
   {
    "work": "ボカロ",
@@ -241,12 +307,6 @@
    "url": "https://hjweb.jp/article/2895078/"
   },
   {
-   "work": "FX戦士くるみちゃん",
-   "date": "2026-11-24",
-   "text": "第9話「上限金利でお願いね▽」のあらすじと先行カットが公開され、芽吹が100万円の借金を懇願する。",
-   "url": "https://news.yahoo.co.jp/articles/7b09e4fec09b03773d61a6c2258f3a515cacce52"
-  },
-  {
    "work": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
    "date": "2026-11-24",
    "text": "第8話の場面写真とあらすじが公開され、11月26日から順次放送される。",
@@ -277,12 +337,6 @@
    "url": "https://j-mag.org/news/w180136-ep22"
   },
   {
-   "work": "探偵はもう、死んでいる。Season2",
-   "date": "2026-11-24",
-   "text": "第8話「月明りの夜に、君は誓う」のあらすじと先行カット、予告映像が公開された。",
-   "url": "https://ln-news.com/articles/127285"
-  },
-  {
    "work": "美女と野獣",
    "date": "2026-11-24",
    "text": "結城座の日伊共同制作「美女と野獣」が2027年1月6日〜11日にザ・スズナリで上演決定。",
@@ -307,28 +361,22 @@
    "url": "https://www.nhk.jp/g/blog/t97qcubj9t/"
   },
   {
+   "work": "遊戯王",
+   "date": "2026-11-24",
+   "text": "『遊戯王マスターデュエル』でブラックフライデーキャンペーン開始、新パックも登場。",
+   "url": "https://gamebiz.jp/news/435863"
+  },
+  {
    "work": "モンハン",
    "date": "2026-11-23",
    "text": "モンハンNowのシーズン11ピリオド3が11月23日に始まり、カーニバルなど大型イベントが開催される。",
    "url": "https://monsterhunternow.com/ja/news?tags=tag.event&page=1"
   },
   {
-   "work": "鬼滅の刃",
-   "date": "2026-11-23",
-   "text": "「城とドラゴン」とのコラボ開催が決定し、11月30日から実施される。",
-   "url": "https://kimetsu.com/news/?id=71748&p=1"
-  },
-  {
    "work": "リコリス・リコイル",
    "date": "2026-11-23",
    "text": "JR東海「推し旅」コラボ第2弾のキービジュアルが公開され、12月23日から開催される。",
    "url": "https://anihk.com/ja/news/lycoris-recoil-jr-tokai-nagoya-wave-two-visual"
-  },
-  {
-   "work": "ゴールデンカムイ",
-   "date": "2026-11-23",
-   "text": "極楽湯・RAKU SPAとのコラボ「湯上黄金郷」が12月10日から開催決定。",
-   "url": "http://www.excite.co.jp/news/article/Animeanime_105034/"
   },
   {
    "work": "死亡遊戯で飯を食う。",
@@ -353,12 +401,6 @@
    "date": "2026-11-22",
    "text": "「いい夫婦の日」に原作者と声優が美世と清霞の結婚を祝福し、書き下ろしショートストーリーも公開された。",
    "url": "https://natalie.mu/comic/news/699159"
-  },
-  {
-   "work": "千歳くんはラムネ瓶のなか 第2クール",
-   "date": "2026-11-22",
-   "text": "第20話「ぷんぷん織り姫としくしく彦星」のあらすじと先行場面カットが公開された。",
-   "url": "https://moca-news.net/artdisp.php?artid=202611221600a00"
   },
   {
    "work": "メイドインアビス",
@@ -427,22 +469,10 @@
    "url": "https://thetv.jp/news/detail/1459081/"
   },
   {
-   "work": "遊戯王",
-   "date": "2026-11-20",
-   "text": "プロモーションショートアニメ『Yu-Gi-Oh! CARD GAME THE CHRONICLES』最新話『罪宝狩りの悪魔Ⅳ』が公開された。",
-   "url": "https://yu-gi-oh.jp/news/3_ukkw91foz/"
-  },
-  {
    "work": "ブルーロック",
    "date": "2026-11-20",
    "text": "11月20日の「入寮記念日」に合わせ、作者2人の描き下ろし色紙と特別コメントが公開された。",
    "url": "https://news.nicovideo.jp/watch/nw20017951"
-  },
-  {
-   "work": "呪術廻戦",
-   "date": "2026-11-19",
-   "text": "ジャンプフェスタ2027のMAPPAブース描き下ろしイラストが解禁され、虎杖ら5人の私服姿が公開された。",
-   "url": "https://times.abema.tv/articles/-/10290929?page=1"
   },
   {
    "work": "進撃の巨人",
@@ -485,6 +515,12 @@
    "date": "2026-11-17",
    "text": "第8話「白霧の森」のあらすじと先行場面カットが公開された。",
    "url": "https://eeo.today/media/2026/11/17/413592/"
+  },
+  {
+   "work": "上伊那ぼたん、酔へる姿は百合の花",
+   "date": "2026-11-17",
+   "text": "原作コミックス第9巻が2027年1月20日に発売決定と作者が発表。",
+   "url": "https://tonarinohey.fanbox.cc/posts/12944849"
   },
   {
    "work": "日本三國",
@@ -539,13 +575,7 @@
    "date": "2026-11-12",
    "text": "「クリアカード編」とサンリオキャラクターズのコラボグッズが11月19日に発売されます。",
    "url": "https://mopozukan.jp/features/guide-sanrio-1427342c09e4/"
-  },
-  {
-   "work": "上伊那ぼたん",
-   "date": "2026-11-10",
-   "text": "POP UP SHOPが12月19日から秋葉原と大阪で開催されます。巫女姿の描き下ろしグッズも販売されます。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000642.000080650.html"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
