@@ -661,6 +661,19 @@
         + '<div class="thread-row"><span class="thread-note" style="margin:0">' + noteText + '</span>'
         + '<span class="' + leftCls + '">' + leftLabel + '</span></div>'
         + '<div style="margin-top:6px"><a href="https://shinsuteweb.github.io/Shinsute-odai-archive/" style="color:var(--green-dark);font-weight:700;font-size:13.5px;text-decoration:none">過去のお題アーカイブを見る ›</a></div>';
+      if (t.summary && t.summary.answers && t.summary.answers.length) {
+        var s = t.summary;
+        var rows = s.answers.map(function(a, i){
+          return '<div style="margin-top:5px"><span style="font-weight:700">' + (i + 1) + '.' + escapeHtml(a.name) + '</span><br><span style="color:var(--muted)">　『' + escapeHtml(a.text) + '』</span></div>';
+        }).join("");
+        html += '<details style="margin-top:10px;border-top:1px dashed var(--line);padding-top:8px">'
+          + '<summary style="cursor:pointer;font-weight:700;font-size:14px;color:var(--green-dark)">⭐️前回のお題のまとめ（第' + (+s.no) + '回）</summary>'
+          + '<div style="margin-top:6px;font-size:13.5px;line-height:1.55">'
+          + '<div>◆お題：' + escapeHtml(s.title) + '</div>'
+          + '<div style="margin-top:2px">' + (+s.participants) + '名の皆さんにご参加いただきました。ありがとうございます！</div>'
+          + rows
+          + '</div></details>';
+      }
       document.getElementById("themeBody").innerHTML = html;
       document.getElementById("themePanel").hidden = false;
     } catch (e) {}
