@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "work": "ポケモン",
+   "date": "2026-12-16",
+   "text": "ポケポケに新拡張パック「銀海の伝説」が登場し、ゲーム内イベント開催も発表された。",
+   "url": "https://www.gamer.ne.jp/news/202612160015/"
+  },
+  {
+   "work": "冰剣の魔術師が世界を統べるⅡ",
+   "date": "2026-12-16",
+   "text": "第11話「世界最強の魔術師である少年は再び戦場へ赴く」のあらすじと先行場面カットが公開された。",
+   "url": "https://news.yahoo.co.jp/articles/6a48561a6fa46e735778f2a20a2bb0bbf376edc9"
+  },
+  {
+   "work": "薬屋のひとりごと 第3期",
+   "date": "2026-12-16",
+   "text": "劇場版×京急コラボの追加企画としてフリーパスセット発売やラッピング列車運行が発表された。",
+   "url": "https://news.mynavi.jp/article/20261216-5555398/"
+  },
+  {
+   "work": "生徒会にも穴はある！",
+   "date": "2026-12-16",
+   "text": "原作コミックス第14巻が発売された。",
+   "url": "https://natalie.mu/comic/news/700797"
+  },
+  {
+   "work": "名探偵プリキュア！",
+   "date": "2026-12-16",
+   "text": "『ストリートファイター6』とのコラボ開催告知トレイラーが公開され、全4話のフルボイスストーリーが12月17日から順次配信される。",
+   "url": "https://www.4gamer.net/games/635/G063504/20261216026/"
+  },
+  {
+   "work": "らんま1/2 第3期",
+   "date": "2026-12-16",
+   "text": "ガシャポン「ぎゅーこっと」全4種が12月第3週に発売されることが発表された。",
+   "url": "https://news.mynavi.jp/article/20261216-5544931/"
+  },
+  {
+   "work": "氷の城壁 第2期",
+   "date": "2026-12-16",
+   "text": "第26話「存在」のあらすじ・先行カットが公開され、第25・26話の再放送も決定した。",
+   "url": "https://thetv.jp/news/detail/1467864/"
+  },
+  {
+   "work": "名探偵コナン",
+   "date": "2026-12-16",
+   "text": "セガのホログラム缶バッジVol.3（全8種）が2027年4月販売予定で予約受付開始。",
+   "url": "https://www.sega.jp/topics/detail/261216_3/"
+  },
+  {
+   "work": "コードギアス",
+   "date": "2026-12-16",
+   "text": "新作『星追いのアスパル』が2027年3月から4カ月連続で劇場イベント上映決定、特報PVも公開。",
+   "url": "https://natalie.mu/comic/news/703094"
+  },
+  {
    "work": "鬼滅の刃",
    "date": "2026-12-15",
    "text": "スマホゲーム「血風剣戟モバイル」が2027年春配信決定、事前登録も開始。",
@@ -25,12 +79,6 @@
    "url": "https://moca-news.net/artdisp.php?artid=202612151900a02"
   },
   {
-   "work": "ポケモン",
-   "date": "2026-12-15",
-   "text": "「ポケカABC」第二ラウンドが12月18日20時にポケモン公式YouTubeで配信される。",
-   "url": "https://www.appbank.net/2026/12/15/game/3203257.php"
-  },
-  {
    "work": "ガールズバンドクライ",
    "date": "2026-12-15",
    "text": "ゲーム『First Riff』のCanna Lily榊原紫苑役・紫乃月姫咲さんが脱退・降板すると発表された。",
@@ -49,22 +97,16 @@
    "url": "https://www.bnfw.co.jp/eye/articles/n30222/"
   },
   {
-   "work": "冰剣の魔術師が世界を統べるⅡ",
+   "work": "ホタルの嫁入り",
    "date": "2026-12-15",
-   "text": "12月17日放送の第11話「世界最強の魔術師である少年は再び戦場へ赴く」のあらすじ・先行場面カットが公開された。",
-   "url": "https://moca-news.net/artdisp.php?artid=202612151800a02"
+   "text": "12月18日21時からのABEMA「SHIBUYA ANIME BASE」に紗都子役Lynnが出演し特集される。",
+   "url": "https://mantan-web.jp/prtimes/article/20261215prt00m200000606a.html"
   },
   {
    "date": "2026-12-14",
    "text": "舞台『呪術廻戦』-渋谷事変 後編-が2027年4月に大阪・東京で上演、キャスト・日程など全情報を公開。",
    "url": "https://www.okinawatimes.co.jp/articles/-/1987899",
    "work": "呪術廻戦"
-  },
-  {
-   "work": "薬屋のひとりごと 第3期",
-   "date": "2026-12-14",
-   "text": "劇場版主題歌・米津玄師「春が灯り」のフルアニメMVが公開された。",
-   "url": "https://www.cinematoday.jp/news/N0158547"
   },
   {
    "date": "2026-12-14",
@@ -131,12 +173,6 @@
    "date": "2026-12-14",
    "text": "12月16日放送の第11話「王都を観光してみた！」のあらすじと先行場面カットが公開された。",
    "url": "https://moca-news.net/artdisp.php?artid=202612140000a01"
-  },
-  {
-   "work": "生徒会にも穴はある！",
-   "date": "2026-12-13",
-   "text": "Blu-ray＆DVD第4巻特典の生徒会ASMR照井有栖Ver.試聴動画が公開された。",
-   "url": "https://www.youtube.com/watch?v=taQSgtLjNso"
   },
   {
    "work": "ブルーロック",
@@ -217,12 +253,6 @@
    "url": "https://topics.smt.docomo.ne.jp/article/thetv/entertainment/thetv-1466833"
   },
   {
-   "work": "名探偵プリキュア！",
-   "date": "2026-12-12",
-   "text": "第45話「チョベリグでチョベリバ」のあらすじと先行場面カットが公開された。",
-   "url": "https://news.denfaminicogamer.jp/news/261212f"
-  },
-  {
    "work": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
    "date": "2026-12-11",
    "text": "12月15日放送の第11話「水着でダンジョン」の先行カットが公開された。",
@@ -269,18 +299,6 @@
    "date": "2026-12-10",
    "text": "第2クールが2027年1月6日23時45分から放送開始と発表され、始動ビジュアルも公開された。",
    "url": "https://mantan-web.jp/article/20261207dog00m200079000a.html"
-  },
-  {
-   "work": "ホタルの嫁入り",
-   "date": "2026-12-10",
-   "text": "第10話「確信」のあらすじと先行カットが公開され、朝霧役に伊藤静が出演すると発表された。",
-   "url": "https://news.mynavi.jp/article/20261210-5525456/"
-  },
-  {
-   "work": "らんま1/2 第3期",
-   "date": "2026-12-10",
-   "text": "第35話「愛のさば折り」のあらすじ、先行場面カット、予告映像が公開された。",
-   "url": "https://prtimes.jp/main/html/rd/p/000002093.000002610.html"
   },
   {
    "work": "野生のラスボスが現れた！ 第2期",
@@ -355,6 +373,12 @@
    "url": "https://gamewith.jp/gamedb/10669/articles/67087"
   },
   {
+   "work": "彼女の友達",
+   "date": "2026-12-10",
+   "text": "OceanVeilで英語吹替版が12月18日から配信開始と発表された。",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789"
+  },
+  {
    "work": "パンどろぼう",
    "date": "2026-12-09",
    "text": "12月11日放送の第11話のあらすじと先行場面カットが公開された。",
@@ -365,12 +389,6 @@
    "date": "2026-12-09",
    "text": "第11話のあらすじ・先行カットと、くろーばー『READY!!』のリリックビデオ等が公開された。",
    "url": "https://www.excite.co.jp/news/article/AnimagePlus_anime_68441/"
-  },
-  {
-   "work": "氷の城壁 第2期",
-   "date": "2026-12-09",
-   "text": "Relax Timeをテーマにしたオンラインくじが12月11日に発売される。",
-   "url": "https://moca-news.net/artdisp.php?artid=202612091500a02"
   },
   {
    "work": "メイドインアビス",
@@ -539,12 +557,6 @@
    "date": "2026-12-04",
    "text": "完結記念の箏曲コンサートが2027年4月29日に北とぴあで開催され、作中曲「和」「戯」を世界初演する。",
    "url": "https://cinema.ne.jp/article/detail/95468"
-  },
-  {
-   "work": "名探偵コナン",
-   "date": "2026-12-04",
-   "text": "劇場版第30弾『ふたりの名探偵』の特報映像が公開され、故・山崎和佳奈さんの蘭の声が使われた。",
-   "url": "https://www.okinawatimes.co.jp/articles/-/1980732"
   },
   {
    "work": "死亡遊戯で飯を食う。",
@@ -827,31 +839,7 @@
    "date": "2026-11-26",
    "text": "GiGOとのコラボキャンペーンが11月28日から始まり、描き下ろしグッズの限定景品やポップアップショップが登場する。",
    "url": "https://collabo-cafe.com/events/collabo/sword-art-online-shop-tieup-gigo-2026/"
-  },
-  {
-   "work": "ボカロ",
-   "date": "2026-11-25",
-   "text": "奏「きみが死んでから！」がニコニコVOCALOID SONGS TOP20で首位デビューした。",
-   "url": "https://www.billboard-japan.com/d_news/detail/167730"
-  },
-  {
-   "work": "Free!",
-   "date": "2026-11-25",
-   "text": "京アニショップで劇場版「Free!-the Final Stroke- －POP STYLE－」新商品24点の予約が始まった。",
-   "url": "https://kyoanishop.com/view/news/20261125170237"
-  },
-  {
-   "work": "瑠璃の宝石",
-   "date": "2026-11-25",
-   "text": "踊り子がテーマの描き下ろしイラストを使った抱き枕カバーなどのオリジナルグッズが登場した。",
-   "url": "https://moca-news.net/artdisp.php?artid=202611251800a00"
-  },
-  {
-   "work": "黒子のバスケ",
-   "date": "2026-11-25",
-   "text": "ゲーム『黒子のバスケ Street Rivals』に本作限定の新選手「帝光のキセキ 黄瀬」が登場した。",
-   "url": "https://www.gamespark.jp/release/prtimes/20261125/330839.html"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
