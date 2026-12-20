@@ -94,8 +94,12 @@
     }
   ],
   "records": {
-    "count": 15,
+    "count": 16,
     "recent": [
+      {
+        "date": "12/19",
+        "title": "忘年会（カラオケ＋ちゃんこ）"
+      },
       {
         "date": "12/6",
         "title": "魔法使いの夜＋鳥居くぐり"
@@ -103,10 +107,6 @@
       {
         "date": "11/21〜22",
         "title": "ゆるキャン聖地キャンプ（浩庵）"
-      },
-      {
-        "date": "11/7",
-        "title": "大阪オフ会"
       }
     ],
     "url": "https://shinsuteweb.github.io/shin-onestep-offkai/"
