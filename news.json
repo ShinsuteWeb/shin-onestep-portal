@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "work": "呪術廻戦",
+   "date": "2026-12-21",
+   "text": "ABEMAで12月22日からアニメ全シリーズと劇場版0の無料一挙放送が発表された。",
+   "url": "https://www.oricon.co.jp/news/2501391/full/"
+  },
+  {
+   "work": "ブルーロック",
+   "date": "2026-12-21",
+   "text": "TVアニメ5周年発表会イベントの2027年2月14日開催とABEMA生中継が発表された。",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000004502_000064643/"
+  },
+  {
+   "work": "世界最強の魔女、始めました",
+   "date": "2026-12-21",
+   "text": "第12話のあらすじと先行場面カットが公開された。",
+   "url": "https://moca-news.net/artdisp.php?artid=202612211400a01"
+  },
+  {
+   "work": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+   "date": "2026-12-21",
+   "text": "Chapter 13「分出勝負」のあらすじと先行カットが公式サイトで公開された。",
+   "url": "https://saikyosoubi.com/story/"
+  },
+  {
+   "work": "魔法騎士レイアース",
+   "date": "2026-12-21",
+   "text": "第2クールのキービジュアルとメインPV、追加キャスト、OP・EDテーマが発表された。",
+   "url": "https://news.yahoo.co.jp/articles/c39bd65a1cac98d7ac1113fcfaf4619f51a112e3"
+  },
+  {
+   "work": "ミルキーサブウェイ",
+   "date": "2026-12-21",
+   "text": "『アリス・ギア・アイギス』とのコラボが12月24日開始、特設サイトとティザーPVが公開された。",
+   "url": "https://colopl.co.jp/news/pressrelease/2026122102.php"
+  },
+  {
    "work": "ちいかわ",
    "date": "2026-12-20",
    "text": "さすまたピック付き「アニメちいかわ ヤーッ!!グミ」が12月21日から発売と発表された。",
@@ -25,6 +61,36 @@
    "url": "https://news.yahoo.co.jp/articles/347398dcfc9f055eb3b9390ab80f88199956e2d7"
   },
   {
+   "work": "角醒ハンター オメガホーン",
+   "date": "2026-12-20",
+   "text": "初の公式キャラクターブック『大地の書』が2027年1月29日に発売決定と発表された。",
+   "url": "https://mantan-web.jp/prtimes/article/20261220prt00m200000049a.html"
+  },
+  {
+   "work": "スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE",
+   "date": "2026-12-20",
+   "text": "本作のキャラも収録するシールウエハース第10弾が12月21日発売と発表された。",
+   "url": "https://www.oricon.co.jp/news/2500501/full/"
+  },
+  {
+   "work": "メイドインアビス",
+   "date": "2026-12-20",
+   "text": "劇場アニメ『目覚める神秘』の上映劇場32館追加が発表され、2027年1月1日から順次上映される。",
+   "url": "https://nijimen.kusuguru.co.jp/topics/690853"
+  },
+  {
+   "work": "アオアシ Season2",
+   "date": "2026-12-20",
+   "text": "第2クールがNHK Eテレで2027年4月から放送予定と発表され、予告映像も公開された。",
+   "url": "https://www.nhk.jp/g/ts/7MY7M5YYQ6/blog/bl/pe9p4r6P7j/bp/pY52z0Q4En/"
+  },
+  {
+   "work": "ペルソナ",
+   "date": "2026-12-20",
+   "text": "『P5X』に『P3R』のエリザベスが12月24日からコラボ参戦すると発表された。",
+   "url": "https://news.denfaminicogamer.jp/news/261220h"
+  },
+  {
    "work": "鬼滅の刃",
    "date": "2026-12-19",
    "text": "極楽湯・RAKU SPAとのコラボ第5弾が決定し、2027年1月7日から39店舗で開催される。",
@@ -35,12 +101,6 @@
    "date": "2026-12-19",
    "text": "最終話・第12話のあらすじ＆先行カットとWEB予告が公開された（12月20日放送）。",
    "url": "https://news.ameba.jp/entry/20261219-42741893"
-  },
-  {
-   "work": "呪術廻戦",
-   "date": "2026-12-19",
-   "text": "TVアニメ第4期「死滅回游 後編」が2027年10月放送決定、PV第1弾と新キャストも解禁された。",
-   "url": "https://news.mynavi.jp/article/20261219-5570613/"
   },
   {
    "work": "あんさんぶるスターズ！",
@@ -61,10 +121,10 @@
    "url": "https://times.abema.tv/articles/-/10298745"
   },
   {
-   "work": "角醒ハンター オメガホーン",
+   "work": "魔法少女育成計画restart",
    "date": "2026-12-19",
-   "text": "第弐拾壱話「高めろ！ハンターVSギャバン！」のあらすじと予告が公開された。",
-   "url": "https://www.iwate-np.co.jp/article/oricon/2500700"
+   "text": "第12話のあらすじと先行場面カットが公開された。",
+   "url": "https://moca-news.net/artdisp.php?artid=202612190100a01"
   },
   {
    "work": "ポケモン",
@@ -95,12 +155,6 @@
    "date": "2026-12-18",
    "text": "『Magia Exedra』で新限定★5キオク登場と新ストーリーイベントが12月18日に開始された。",
    "url": "https://www.aniplex.co.jp/lineup/madoka_ex/news/detail/?id=71946"
-  },
-  {
-   "work": "魔法少女育成計画restart",
-   "date": "2026-12-18",
-   "text": "12月21日放送の最終回第12話「アンドエトセトラ」のあらすじと場面カットが公開された。",
-   "url": "https://www.ota-suke.jp/news/293310"
   },
   {
    "work": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
@@ -139,10 +193,16 @@
    "url": "https://news.infoseek.co.jp/article/otakulab_218279/"
   },
   {
-   "work": "ブルーロック",
+   "work": "ドラゴンボール",
    "date": "2026-12-18",
-   "text": "スマパチ「eフィーバーブルーロック」のスマホアプリ版が発表され、事前登録が開始された。",
-   "url": "https://www.zaikei.co.jp/releases/3775646/"
+   "text": "コスパの新グッズが発表され、ジャンプフェスタ2027で一部先行販売される。",
+   "url": "http://www.excite.co.jp/news/article/prtimes_2026-12-18-99047-1745/"
+  },
+  {
+   "work": "バーテックスフォース",
+   "date": "2026-12-18",
+   "text": "最終話・第12話のWEB予告が公式サイトで公開された。",
+   "url": "https://www.aniplex.co.jp/lineup/vertexforce/news/detail/?id=71972"
   },
   {
    "work": "名探偵プリキュア！",
@@ -203,12 +263,6 @@
    "date": "2026-12-17",
    "text": "12月21日放送の第11話「誰もひとりで死なせたくないけど質問ある？」のあらすじと場面カットが公開された。",
    "url": "https://www.ota-suke.jp/news/293287"
-  },
-  {
-   "work": "スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE",
-   "date": "2026-12-17",
-   "text": "ジョジョ誕生40周年企画が発表され、ジャンプフェスタ2027で本作第1話の特製試し読みコミック配布も決まった。",
-   "url": "https://mantan-web.jp/article/20261216dog00m200048000a.html"
   },
   {
    "work": "超巡！超条先輩",
@@ -313,16 +367,16 @@
    "url": "https://www.bnfw.co.jp/eye/articles/n30222/"
   },
   {
-   "work": "ドラゴンボール",
-   "date": "2026-12-15",
-   "text": "「ドラゴンボールZ ドッカンバトル」に新LRキャラクター「超サイヤ人バーダック」が登場。",
-   "url": "https://www.gamer.ne.jp/news/202612150044/"
-  },
-  {
    "work": "追放された転生重騎士はゲーム知識で無双する",
    "date": "2026-12-15",
    "text": "第25話「悪夢の怪馬」のあらすじと先行カットが公開された。",
    "url": "https://news.yahoo.co.jp/articles/5664fdc8508d93e3a50fca18b2d55de3f9a20122"
+  },
+  {
+   "work": "ガールズ＆パンツァー",
+   "date": "2026-12-15",
+   "text": "『もっとらぶらぶ作戦です！』第11話の場面写真とあらすじが公開された。",
+   "url": "https://www.sunrise-world.net/news/news_ttl.php?offset=0&title_id=696"
   },
   {
    "work": "にじさんじ",
@@ -361,22 +415,16 @@
    "url": "https://news.jp/i/1505143142385288051"
   },
   {
-   "work": "世界最強の魔女、始めました",
-   "date": "2026-12-14",
-   "text": "12月16日放送の第11話「王都を観光してみた！」のあらすじと先行場面カットが公開された。",
-   "url": "https://moca-news.net/artdisp.php?artid=202612140000a01"
-  },
-  {
-   "work": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-   "date": "2026-12-14",
-   "text": "12月20日放送のChapter 12「二度あることは三度ある」のあらすじと場面カットが公開された。",
-   "url": "https://www.ota-suke.jp/news/293234"
-  },
-  {
    "work": "ヤニねこ",
    "date": "2026-12-14",
    "text": "コミックス100万部突破を記念したキャラ人気投票の実施が発表された。",
    "url": "https://mantan-web.jp/article/20261210dog00m200107000a.html"
+  },
+  {
+   "work": "ドラゴンボール超 ビルス",
+   "date": "2026-12-14",
+   "text": "第10話「黄金のF」の場面カットが公開され、ゴールデンフリーザが登場した。",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122319038"
   },
   {
    "work": "ぼっち・ざ・ろっく",
@@ -401,12 +449,6 @@
    "date": "2026-12-13",
    "text": "第12話「ツクヨミ学園ダンジョン」のあらすじと先行カットが公開されました。",
    "url": "https://dengekionline.com/article/202612/97252"
-  },
-  {
-   "work": "ドラゴンボール超 ビルス",
-   "date": "2026-12-13",
-   "text": "第10話「黄金のF」の放送後にあらすじ＆場面カットが公開された。",
-   "url": "https://www.47news.jp/15374657.html"
   },
   {
    "work": "「鬼滅の刃」シリーズ全編再放送",
@@ -437,12 +479,6 @@
    "date": "2026-12-11",
    "text": "F:NEXよりノンスケールフィギュアの企画進行中が発表された。",
    "url": "https://figure-times.com/fnex%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%8C%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E5%8C%96/"
-  },
-  {
-   "work": "魔法騎士レイアース",
-   "date": "2026-12-10",
-   "text": "第2クールが2027年1月6日23時45分から放送開始と発表され、始動ビジュアルも公開された。",
-   "url": "https://mantan-web.jp/article/20261207dog00m200079000a.html"
   },
   {
    "work": "PSYREN -サイレン-",
@@ -515,12 +551,6 @@
    "date": "2026-12-09",
    "text": "“応援”テーマの描き下ろしイラスト新作グッズがコミックマーケット109で販売決定と発表された。",
    "url": "https://www.gamespark.jp/release/prtimes/20261209/334572.html"
-  },
-  {
-   "work": "メイドインアビス",
-   "date": "2026-12-08",
-   "text": "複製原画展『マンガ メイドインアビス展』大阪会場が12月19日から開催決定。",
-   "url": "https://dtimes.jp/post-1492810/"
   },
   {
    "work": "フールナイト",
@@ -611,12 +641,6 @@
    "date": "2026-12-06",
    "text": "『聖戦士ダンバイン』×メカトロウィーゴのプラモ「だんばいん＆どらむろ」の完成見本写真が公開された。",
    "url": "https://hobby.dengeki.com/news/3255342/"
-  },
-  {
-   "work": "アオアシ Season2",
-   "date": "2026-12-06",
-   "text": "NHK公式サイトで第11話「エゴイストの行方」の場面写真が先行公開された。",
-   "url": "https://www.nhk.jp/g/ts/7MY7M5YYQ6/blog/bl/pe9p4r6P7j/bp/pq9nl1xz1d/"
   },
   {
    "work": "アイドルマスター",
@@ -713,12 +737,6 @@
    "date": "2026-12-03",
    "text": "『ペルソナ5 ザ・ロイヤル』のねんどろいどさぷらいずVol.1・Vol.2の商品化が決定した。",
    "url": "https://news.denfaminicogamer.jp/news/2612032l"
-  },
-  {
-   "work": "ガールズ＆パンツァー",
-   "date": "2026-12-03",
-   "text": "アクアワールド大洗とのコラボイベントが12月19日から始まり、声優トークショーも行われる。",
-   "url": "https://en.aquaworld-oarai.com/2026/12/03/girls-und-panzer/"
   },
   {
    "work": "桃源暗鬼 ～日光・華厳の滝編～",
@@ -827,37 +845,7 @@
    "date": "2026-12-01",
    "text": "『けいおん!』のぷちサイズぬいぐるみ「ぷちっしゅ!」が2027年5月よりプライズ景品で登場。",
    "url": "https://collabo-cafe.com/events/collabo/k-on-puchisshu-prize-2027/?amp=1"
-  },
-  {
-   "work": "負けヒロインが多すぎる！",
-   "date": "2026-11-30",
-   "text": "「まるくじ」でゴシック＆ロリータ衣装の描き下ろしグッズくじが11月30日から販売開始。",
-   "url": "https://www.instagram.com/p/DgW7kfvEqH-/"
-  },
-  {
-   "work": "機動戦士Gundam GQuuuuuuX",
-   "date": "2026-11-30",
-   "text": "2027年1月5日よりTOKYO MXで再放送が決定し、池田由美描き下ろしのマチュとニャアンのイラストが公開された。",
-   "url": "https://news.denfaminicogamer.jp/news/2611302g"
-  },
-  {
-   "work": "エヴァンゲリオン",
-   "date": "2026-11-30",
-   "text": "「ヱヴァンゲリヲン新劇場版」全4作が12月18日からNetflixで世界配信されることが決定した。",
-   "url": "https://www.sankei.com/article/20261130-QQS3UBZRFFPA7LCKWZEF5YXJNU/?outputType=theme_oriconnews"
-  },
-  {
-   "work": "天官賜福",
-   "date": "2026-11-30",
-   "text": "『天官賜福 貮』のアベイル限定ミニキャラグッズが12月5日より発売。",
-   "url": "https://collabo-cafe.com/events/collabo/tenkanshifuku-minichara-goods-avail-2026/?amp=1"
-  },
-  {
-   "work": "プロセカ",
-   "date": "2026-11-30",
-   "text": "プロセカでイベント「Spark the Pulse」が11月30日より開催、新★4ガチャも登場。",
-   "url": "https://bestcalendar.jp/press/170108"
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }
