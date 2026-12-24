@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "work": "転生したら剣でしたII",
+   "date": "2026-12-24",
+   "text": "TVアニメ第3期の制作決定が発表され、制作決定イラストとCMが公開された。",
+   "url": "https://www.oricon.co.jp/news/2501866/full/"
+  },
+  {
+   "work": "ちいかわ",
+   "date": "2026-12-24",
+   "text": "「むちゃでかシリコンライト」3種が12月下旬より順次発売、公式ストアで予約開始。",
+   "url": "https://news.yahoo.co.jp/articles/78f9b536dbc23b72848a5ed34723e5eecbf37c80"
+  },
+  {
+   "work": "氷の城壁 第2期",
+   "date": "2026-12-24",
+   "text": "第2期最終回・第27話「解氷」のあらすじと場面写真が公開された。",
+   "url": "https://eeo.today/media/2026/12/24/425007/"
+  },
+  {
+   "work": "攻殻機動隊",
+   "date": "2026-12-24",
+   "text": "攻殻機動隊展会場販売商品「名/NA」コラボ商品のEC販売がスタート。",
+   "url": "https://theghostintheshell.jp/products/ghost-and-the-shell-na-new"
+  },
+  {
+   "work": "あんさんぶるスターズ！",
+   "date": "2026-12-24",
+   "text": "舞台『あんさんぶるスターズ!!THE STAGE』-DEBUT SHOWCASE-が開幕。",
+   "url": "https://natalie.mu/stage/news/704660"
+  },
+  {
+   "work": "ホタルの嫁入り",
+   "date": "2026-12-24",
+   "text": "最終回・第12話「幸せにしたい人」のあらすじと先行カットが公開された。",
+   "url": "https://news.mynavi.jp/article/20261224-5595036/"
+  },
+  {
+   "work": "ガールズバンドクライ",
+   "date": "2026-12-24",
+   "text": "ゲーム『First Riff』のF-272ゲームKVと「ガルリフマガジン」12月号を公開。",
+   "url": "https://mantan-web.jp/prtimes/article/20261224prt00m200000004a.html"
+  },
+  {
+   "work": "アイドルマスター",
+   "date": "2026-12-24",
+   "text": "ライバーアイドル「vα-liv」とKep1erのコラボ楽曲制作が決定。",
+   "url": "https://news.denfaminicogamer.jp/news/261224s"
+  },
+  {
+   "work": "ホテル・インヒューマンズ 第2期",
+   "date": "2026-12-24",
+   "text": "第26話「バースデー・ソング4」の先行カットが公開された。",
+   "url": "https://realsound.jp/movie/2026/12/post-2627027.html"
+  },
+  {
+   "work": "マロニエ王国の七人の騎士",
+   "date": "2026-12-24",
+   "text": "第1話～第12話の年始一挙放送が決定、Eテレで1月2日・3日に放送される。",
+   "url": "https://www.nhk.jp/g/ts/3HCBR7VY7D/blog/bl/peyOndR4yr/bp/p71a6GQ4N7/"
+  },
+  {
    "work": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
    "date": "2026-12-23",
    "text": "続編「半グレ編」の製作決定が発表され、記念ビジュアルと原作描き下ろしイラストが公開された。",
@@ -19,34 +79,40 @@
    "url": "https://animeanime.jp/article/2026/12/23/105898.html"
   },
   {
-   "work": "転生したら剣でしたII",
-   "date": "2026-12-23",
-   "text": "第3期の制作が発表され、告知CMとビジュアルが公開された。",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175"
-  },
-  {
    "work": "転生ゴブリンだけど質問ある？",
    "date": "2026-12-23",
    "text": "『スライム倒して300年』とのコラボイラストが公開された。",
    "url": "https://natalie.mu/comic/news/704427"
   },
   {
-   "work": "ちいかわ",
-   "date": "2026-12-22",
-   "text": "映画『ちいかわ』入場者特典第13〜17弾と、1月1日からの特別フォーマット上映追加が発表された。",
-   "url": "https://natalie.mu/eiga/news/704154"
-  },
-  {
    "work": "ポケモン",
-   "date": "2026-12-22",
-   "text": "「ポケモン東京ばな奈」が12月26日から1月6日まで大宮駅に期間限定で登場すると発表された。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/691957"
+   "date": "2026-12-23",
+   "text": "NHK紅白歌合戦の特別企画にポケモンの出演が決定した。",
+   "url": "https://game.watch.impress.co.jp/docs/news/2167469.html"
   },
   {
-   "work": "氷の城壁 第2期",
-   "date": "2026-12-22",
-   "text": "第2期最終話（第27話）「解氷」のあらすじと先行カットが公開、12月24日深夜に放送される。",
-   "url": "https://thetv.jp/news/detail/1471023/"
+   "work": "ブルーロック",
+   "date": "2026-12-23",
+   "text": "スマパチ機「eフィーバーブルーロック」のスマホ向けアプリが販売開始。",
+   "url": "https://www.zaikei.co.jp/releases/3782743/"
+  },
+  {
+   "work": "ドラゴンボール",
+   "date": "2026-12-23",
+   "text": "『ドラゴンボール レジェンズ』年末キャンペーン第3弾開始、ULTRA超サイヤ人4孫悟空が登場。",
+   "url": "https://gamewith.jp/gamedb/2775/articles/67860"
+  },
+  {
+   "work": "カードキャプターさくら",
+   "date": "2026-12-23",
+   "text": "クリアカード編の新グッズ6種がAMNIBUSで受注開始と発表された。",
+   "url": "https://www.oricon.co.jp/pressrelease/3148242/"
+  },
+  {
+   "work": "幻想水滸伝",
+   "date": "2026-12-23",
+   "text": "2クール目が2027年1月5日開始、新キャストと新OP・ED、第4弾PVが公開された。",
+   "url": "https://natalie.mu/comic/news/704307"
   },
   {
    "work": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
@@ -79,22 +145,22 @@
    "url": "https://japan.zdnet.com/release/31235089/"
   },
   {
-   "work": "攻殻機動隊",
+   "work": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
    "date": "2026-12-22",
-   "text": "TVアニメ『攻殻機動隊 THE GHOST IN THE SHELL』Blu-ray BOXが12月23日に発売。",
-   "url": "https://www.sunrise-world.net/news/news.php?id=30170"
+   "text": "12月24日放送の第12話の場面写真とあらすじが公開された。",
+   "url": "https://www.bnfw.co.jp/eye/articles/n30320/"
+  },
+  {
+   "work": "夏目友人帳",
+   "date": "2026-12-22",
+   "text": "「LINE バブル2」とのコラボが開始し、無料LINEスタンプ全8種を配信。",
+   "url": "https://www.excite.co.jp/news/article/Nijimen_0000000000692910/"
   },
   {
    "work": "呪術廻戦",
    "date": "2026-12-21",
    "text": "ABEMAで12月22日からアニメ全シリーズと劇場版0の無料一挙放送が発表された。",
    "url": "https://www.oricon.co.jp/news/2501391/full/"
-  },
-  {
-   "work": "ブルーロック",
-   "date": "2026-12-21",
-   "text": "TVアニメ5周年発表会イベントの2027年2月14日開催とABEMA生中継が発表された。",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000004502_000064643/"
   },
   {
    "work": "世界最強の魔女、始めました",
@@ -145,6 +211,12 @@
    "url": "https://hobby.watch.impress.co.jp/docs/news/2165642.html"
   },
   {
+   "work": "ダンジョン飯",
+   "date": "2026-12-21",
+   "text": "『ドラゴンズドグマ2：ダークアリズン』コラボの年越しSNSキャンペーン開催が発表。",
+   "url": "http://www.excite.co.jp/news/article/prtimes_2026-12-21-13450-6251/"
+  },
+  {
    "work": "TANK CHAIR-戦車椅子-",
    "date": "2026-12-20",
    "text": "Season 2の制作決定と2027年放送が発表され、描き下ろしビジュアルとPVが公開された。",
@@ -175,12 +247,6 @@
    "url": "https://www.nhk.jp/g/ts/7MY7M5YYQ6/blog/bl/pe9p4r6P7j/bp/pY52z0Q4En/"
   },
   {
-   "work": "ドラゴンボール",
-   "date": "2026-12-20",
-   "text": "「イタジャガ ドラゴンボール vol.11」が12月21日発売、全30種のメタリックプラカード入り。",
-   "url": "https://www.inside-games.jp/article/2026/12/20/193030.html"
-  },
-  {
    "work": "バーテックスフォース",
    "date": "2026-12-20",
    "text": "最終話放送を記念し、高村和宏監督の描き下ろしイラストが公開された。",
@@ -191,6 +257,12 @@
    "date": "2026-12-20",
    "text": "本編完結記念フェアが12月25日より全国対象書店で開催、最終巻11巻も同日発売。",
    "url": "https://collabo-cafe.com/events/collabo/shiboyugi-kanketsu-kinen-fair-2026/"
+  },
+  {
+   "work": "SPY×FAMILY",
+   "date": "2026-12-20",
+   "text": "劇場版第2弾が2027年冬公開、TVアニメSeason 4が2027年10月放送と発表。",
+   "url": "https://www.sankei.com/article/20261220-N3FY6WF4HJM6FN2WYBSV4WR5LI/?outputType=theme_oriconnews"
   },
   {
    "work": "鬼滅の刃",
@@ -205,16 +277,16 @@
    "url": "https://news.ameba.jp/entry/20261219-42741893"
   },
   {
-   "work": "あんさんぶるスターズ！",
-   "date": "2026-12-19",
-   "text": "BRIGHTEST LIVE“Test Flight”の映画館ライブ・ビューイング詳細とチケット受付が発表された。",
-   "url": "https://mantan-web.jp/prtimes/article/20261219prt00m200000141a.html"
-  },
-  {
    "work": "どうも、好きな人に惚れ薬を依頼された魔女です。",
    "date": "2026-12-19",
    "text": "第12話「魔女と騎士と惚れ薬」のあらすじと先行カットが公開された。",
    "url": "https://nipanipa.com/ja/news/2728859?view=card&page=1"
+  },
+  {
+   "work": "SHIROBAKO",
+   "date": "2026-12-19",
+   "text": "実写映画の主演は賀喜遥香ら乃木坂46の5名、2027年4月23日公開と発表。",
+   "url": "https://www.toei-video.co.jp/shirobako/news/news-99/"
   },
   {
    "work": "薬屋のひとりごと 第3期",
@@ -253,6 +325,24 @@
    "url": "https://mdpr.jp/cinema/detail/4895684"
   },
   {
+   "work": "佐々木とピーちゃん Season2",
+   "date": "2026-12-18",
+   "text": "最終回・第12話のあらすじと先行カットが公開された。",
+   "url": "https://eeo.today/media/2026/12/18/423068/"
+  },
+  {
+   "work": "デジモンアドベンチャー",
+   "date": "2026-12-18",
+   "text": "POP-UP SHOP～DARK COLLECTION～を12月26日からキデイランド原宿・大阪梅田で開催。",
+   "url": "https://animeanime.jp/release/prtimes/20261218/335907.html"
+  },
+  {
+   "work": "幽遊白書",
+   "date": "2026-12-18",
+   "text": "新作スマホゲーム『幽☆遊☆白書 頂上武術会』の事前登録を開始。",
+   "url": "https://www.oricon.co.jp/news/2500748/full/"
+  },
+  {
    "work": "名探偵プリキュア！",
    "date": "2026-12-17",
    "text": "「ストリートファイター6」とのコラボコンテンツが配信開始され、特別ストーリー第1話が公開された。",
@@ -269,12 +359,6 @@
    "date": "2026-12-17",
    "text": "モンストとのクリスマス仕様コラボが12月18日から開催されると発表された。",
    "url": "https://www.monster-strike.com/news/20261217_2.html"
-  },
-  {
-   "work": "ホタルの嫁入り",
-   "date": "2026-12-17",
-   "text": "第11話「進平さんへ。」のあらすじと先行カットが公開され、12月18日23時30分から放送される。",
-   "url": "https://news.mynavi.jp/article/20261217-5560124/"
   },
   {
    "work": "野生のラスボスが現れた！ 第2期",
@@ -331,6 +415,12 @@
    "url": "https://mantan-web.jp/article/20261216dog00m200047000a.html"
   },
   {
+   "work": "サイバーパンクエッジランナーズ",
+   "date": "2026-12-17",
+   "text": "『エッジランナーズ2』コレクターズエディションのXR/ARグラスが日本で予約開始。",
+   "url": "https://www.sankei.com/pressrelease/prtimes/DHKBOGFA7JMCDLKF5AXNEZX6OM/"
+  },
+  {
    "work": "生徒会にも穴はある！",
    "date": "2026-12-16",
    "text": "原作コミックス第14巻が発売された。",
@@ -377,18 +467,6 @@
    "date": "2026-12-16",
    "text": "ジャンプフェスタ2027のクレーンゲーム景品に、Season2のぷれちゃすぬいぐるみ全8種が登場すると発表された。",
    "url": "https://www.sankei.com/pressrelease/prtimes/GG3KVJBVBNJHVL7YWZSTDW3GV4/"
-  },
-  {
-   "work": "ガールズバンドクライ",
-   "date": "2026-12-15",
-   "text": "ゲーム『First Riff』のCanna Lily榊原紫苑役・紫乃月姫咲さんが脱退・降板すると発表された。",
-   "url": "https://news.denfaminicogamer.jp/news/2612153i"
-  },
-  {
-   "work": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
-   "date": "2026-12-15",
-   "text": "12月17日より順次放送の第11話の場面写真とあらすじが公開された。",
-   "url": "https://www.bnfw.co.jp/eye/articles/n30222/"
   },
   {
    "work": "追放された転生重騎士はゲーム知識で無双する",
@@ -461,12 +539,6 @@
    "date": "2026-12-12",
    "text": "全編再放送の遊郭編第2話「遊郭潜入」が12月13日に放送されると案内された。",
    "url": "https://mantan-web.jp/article/20261211dog00m200038000a.html"
-  },
-  {
-   "work": "佐々木とピーちゃん Season2",
-   "date": "2026-12-12",
-   "text": "第11話のあらすじと先行カットが公開された。",
-   "url": "https://topics.smt.docomo.ne.jp/article/thetv/entertainment/thetv-1466833"
   },
   {
    "work": "転生貴族、鑑定スキルで成り上がる 第3期",
@@ -613,12 +685,6 @@
    "url": "https://news.infoseek.co.jp/article/prtimes_000002029_000002703/"
   },
   {
-   "work": "カードキャプターさくら",
-   "date": "2026-12-07",
-   "text": "『TaKaRaBaKo POPUP SHOP』が横浜赤レンガ倉庫で12月12日から開催決定。",
-   "url": "https://natalie.mu/comic/news/701542"
-  },
-  {
    "work": "千歳くんはラムネ瓶のなか 第2クール",
    "date": "2026-12-07",
    "text": "第22話「あの夏の落とし物」のあらすじと先行カットが公開された。",
@@ -643,12 +709,6 @@
    "url": "https://hobby.dengeki.com/news/3255342/"
   },
   {
-   "work": "アイドルマスター",
-   "date": "2026-12-05",
-   "text": "シンデレラ15thライブの公演同時視聴上映会の配信URLが公式サイトで公開された。",
-   "url": "https://idolmaster-official.jp/news/01_20521"
-  },
-  {
    "work": "進撃の巨人",
    "date": "2026-12-05",
    "text": "セガの新ブランドGigantiXから鎧の巨人に変身したライナーのプライズフィギュアが12月11日より展開する。",
@@ -665,12 +725,6 @@
    "date": "2026-12-05",
    "text": "12月6日放送の第13話のあらすじと場面カットが公開され、マイスが新装備Xライズスラッシャーを手にする。",
    "url": "https://news.jp/i/1501797010021057248"
-  },
-  {
-   "work": "デジモンアドベンチャー",
-   "date": "2026-12-05",
-   "text": "『僕らが選んだベストアドベンチャー』で12月6日に『デジモンアドベンチャー』第45話を放送、先行カット公開。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000140.000160365.html"
   },
   {
    "work": "この音とまれ！",
@@ -731,49 +785,7 @@
    "date": "2026-12-04",
    "text": "15周年ポップアップショップが有楽町マルイで開始、福岡・愛知・大阪へ巡回予定。",
    "url": "https://natalie.mu/comic/news/701160"
-  },
-  {
-   "work": "ペルソナ5",
-   "date": "2026-12-03",
-   "text": "『ペルソナ5 ザ・ロイヤル』のねんどろいどさぷらいずVol.1・Vol.2の商品化が決定した。",
-   "url": "https://news.denfaminicogamer.jp/news/2612032l"
-  },
-  {
-   "work": "桃源暗鬼 ～日光・華厳の滝編～",
-   "date": "2026-12-03",
-   "text": "第10話「見える物」のあらすじと先行カットが公開され、12月4日に放送された。",
-   "url": "https://thetv.jp/news/detail/1463814/"
-  },
-  {
-   "work": "SPY×FAMILY",
-   "date": "2026-12-03",
-   "text": "武蔵野市とのコラボで、2027年2月に原画展示や上映会、スタンプラリーが開催される。",
-   "url": "https://natalie.mu/comic/news/700895"
-  },
-  {
-   "work": "大室家",
-   "date": "2026-12-03",
-   "text": "「大室家 dear sisters」「dear friends」がdアニメストアで12月3日から配信開始。",
-   "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13803"
-  },
-  {
-   "work": "ノゲノラ",
-   "date": "2026-12-03",
-   "text": "「ノーゲーム・ノーライフ ゼロ」のチア姿描き下ろしマルチデスクマット全5種がカドストで予約受付中。",
-   "url": "https://hobby.dengeki.com/news/3245061/"
-  },
-  {
-   "work": "宇宙戦艦ヤマト",
-   "date": "2026-12-03",
-   "text": "リメイク最新作『宇宙戦艦ヤマト 完結編ゼロ 無限航路』の制作が決定し、特報が公開された。",
-   "url": "https://natalie.mu/eiga/news/700973"
-  },
-  {
-   "work": "ホテル・インヒューマンズ 第2期",
-   "date": "2026-12-03",
-   "text": "2期10話「バースデー・ソング1」のあらすじ・先行カット・予告映像とゲストキャストが公開。",
-   "url": "https://eeo.today/media/2026/12/03/418263/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
