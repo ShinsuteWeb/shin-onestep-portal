@@ -421,7 +421,7 @@
       var nm = t.match(/<strong>名前：<\/strong>([^<]+)/);
       var bd = t.match(/<strong>誕生日：<\/strong>([^<]+)/);
       if (!nm || !bd) return;
-      var raw = bd[1].trim();
+      var raw = bd[1].trim().replace(/[０-９]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); });
       var dm = raw.match(/(\d{1,2})\s*\/\s*(\d{1,2})/) || raw.match(/(\d{1,2})月\s*(\d{1,2})日/);
       if (!dm) {
         // 「クリスマス」のような行事名での書き方も拾う
