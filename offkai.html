@@ -98,6 +98,10 @@
         var c = '<div class="ev"><span class="date tbd-date">日程未定</span>';
         c += '<div class="ttl">' + esc(x.mark || "🔹") + " " + esc(x.title) + '</div>';
         if (x.host) c += '<div class="row">👥 主催：' + esc(x.host) + '</div>';
+        if (x.period) c += '<div class="row">📅 期間：' + esc(x.period) + '</div>';
+        if (x.place) c += '<div class="row">📍 ' + esc(x.place) + '</div>';
+        if (x.content) c += '<div class="row">📝 ' + esc(x.content) + '</div>';
+        if (x.note) c += '<div class="row">📌 ' + esc(x.note) + '</div>';
         if (x.url) c += '<div class="row">🔗 <a href="' + esc(x.url) + '">' + esc(domain(x.url)) + '</a></div>';
         c += '</div>';
         return c;
