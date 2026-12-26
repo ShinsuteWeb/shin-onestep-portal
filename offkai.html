@@ -27,9 +27,18 @@
   .ev .ttl{font-weight:700;font-size:15px;margin:6px 0 4px}
   .ev .row{font-size:13px;color:#333;line-height:1.6;word-break:break-all}
   .ev .row a{color:#1c6fb8}
-  .tbd{font-size:13.5px;line-height:1.9;color:#222;margin-top:8px}
-  .rec{font-size:13.5px;line-height:2;color:#222}
-  .rec a{color:#1c6fb8;font-weight:700}
+  .tbd{margin-top:14px}
+  .tbd-head{display:inline-block;background:#7a5aa6;color:#fff;border-radius:999px;padding:4px 14px;font-size:15px;font-weight:700}
+  .tbd .ev{border-left:5px solid #7a5aa6}
+  .date.tbd-date{background:#7a5aa6}
+  .rec{font-size:14px;line-height:1.7;color:#222}
+  .rec-count{background:#fff;border-radius:12px;padding:14px;margin-top:10px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.10);border-top:5px solid #e8590c}
+  .rec-count .num{font-size:34px;font-weight:800;color:#e8590c;line-height:1.1}
+  .rec-count .lbl{font-size:13px;color:#555;margin-top:2px}
+  .rec-item{background:#fff;border-radius:10px;padding:10px 12px;margin-top:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;gap:10px;align-items:center}
+  .rec-item .rdate{background:#e8590c;color:#fff;border-radius:6px;padding:2px 8px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .rec-item .rttl{font-weight:700;font-size:14.5px}
+  .rec-link{display:block;text-align:center;background:#e8590c;color:#fff!important;border-radius:999px;padding:12px;margin-top:14px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 2px 8px rgba(232,89,12,.35)}
   .upd{font-size:11.5px;color:var(--muted);text-align:right;margin-top:6px}
   .notice{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:14px;line-height:1.8;text-align:center}
   .notice a{color:#1c6fb8;font-weight:700}
@@ -85,7 +94,14 @@
     document.getElementById("events").innerHTML = html;
     var tbd = d.tbd || [];
     if (tbd.length) {
-      var t = "🗓️ <b>日程未定のオフ会</b><br>" + tbd.map(function(x){ return esc(x.mark || "🔹") + " " + esc(x.title) + "（主催：" + esc(x.host) + "）"; }).join("<br>");
+      var t = '<span class="tbd-head">🗓️ 日程未定のオフ会</span>' + tbd.map(function(x){
+        var c = '<div class="ev"><span class="date tbd-date">日程未定</span>';
+        c += '<div class="ttl">' + esc(x.mark || "🔹") + " " + esc(x.title) + '</div>';
+        if (x.host) c += '<div class="row">👥 主催：' + esc(x.host) + '</div>';
+        if (x.url) c += '<div class="row">🔗 <a href="' + esc(x.url) + '">' + esc(domain(x.url)) + '</a></div>';
+        c += '</div>';
+        return c;
+      }).join("");
       document.getElementById("tbd").innerHTML = t;
     }
     if (d.updated) {
@@ -93,9 +109,9 @@
       document.getElementById("upd").textContent = "（" + Number(p[0]) + "年" + Number(p[1]) + "月" + Number(p[2]) + "日更新）";
     }
     var rec = d.records || {};
-    var r = "これまでに <b>" + esc(rec.count) + "回</b> 開催しました<br>";
-    (rec.recent || []).forEach(function(x){ r += "・" + esc(x.date) + " " + esc(x.title) + "<br>"; });
-    r += '　… <a href="' + esc(rec.url) + '">記録のページで全部見る →</a>';
+    var r = '<div class="rec-count"><div class="num">' + esc(rec.count) + '回</div><div class="lbl">これまでに開催しました 🎉</div></div>';
+    (rec.recent || []).forEach(function(x){ r += '<div class="rec-item"><span class="rdate">' + esc(x.date) + '</span><span class="rttl">' + esc(x.title) + '</span></div>'; });
+    r += '<a class="rec-link" href="' + esc(rec.url) + '">📖 記録のページで全部見る →</a>';
     document.getElementById("records").innerHTML = r;
     document.getElementById("content").hidden = false;
   }).catch(function(){
