@@ -42,6 +42,15 @@
   .upd{font-size:11.5px;color:var(--muted);text-align:right;margin-top:6px}
   .notice{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:14px;line-height:1.8;text-align:center}
   .notice a{color:#1c6fb8;font-weight:700}
+  .searchbox{width:100%;font-size:16px;padding:11px 14px;border:2px solid #3894d6;border-radius:999px;outline:none;margin-top:8px}
+  .searchbox:focus{border-color:#e8590c}
+  .hit{background:#fff;border-radius:10px;padding:10px 12px;margin-top:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .hit .kind{display:inline-block;background:#e8590c;color:#fff;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:700}
+  .hit .kind.plan{background:#3894d6}.hit .kind.tbd{background:#7a5aa6}
+  .hit .ttl{font-weight:700;font-size:15px;margin:6px 0 4px}
+  .hit .snip{font-size:13px;line-height:1.6;color:#333;word-break:break-all}
+  .hit a{color:#1c6fb8;font-weight:700;font-size:13px}
+  mark{background:#ffe066;padding:0 1px;border-radius:2px}
 </style>
 </head>
 <body>
@@ -50,6 +59,11 @@
 <main>
   <div id="locked" class="notice" hidden>このページはポータルで解錠すると見られます。<br><a href="./">ポータルを開く</a></div>
   <div id="content" hidden>
+    <section class="panel">
+      <h2>🔍 オフ会を全文検索</h2>
+      <input class="searchbox" id="q" type="search" placeholder="曲名・参加者・場所などで検索" autocomplete="off">
+      <div id="hits"></div>
+    </section>
     <section class="panel">
       <h2>📅 オフ会の予定</h2>
       <div id="events"></div>
@@ -118,6 +132,59 @@
     r += '<a class="rec-link" href="' + esc(rec.url) + '">📖 記録のページで全部見る →</a>';
     document.getElementById("records").innerHTML = r;
     document.getElementById("content").hidden = false;
+
+    // ---- 全文検索（予定・日程未定・記録・カラオケ曲目） ----
+    var docs = [];
+    (d.events || []).forEach(function(e){
+      docs.push({kind:"予定", cls:"plan", title:e.title, date:e.dateLabel,
+        text:[e.title,e.dateLabel,e.place,e.members,e.content,e.note].filter(Boolean).join(" "), url:e.url || ""});
+    });
+    (d.tbd || []).forEach(function(x){
+      docs.push({kind:"日程未定", cls:"tbd", title:x.title, date:"日程未定",
+        text:[x.title,x.host,x.period,x.place,x.content,x.note].filter(Boolean).join(" "), url:x.url || ""});
+    });
+    var recUrl = (d.records && d.records.url) || "https://shinsuteweb.github.io/shin-onestep-offkai/";
+    fetch(recUrl, {cache:"no-cache"}).then(function(r){ return r.text(); }).then(function(t){
+      var doc = new DOMParser().parseFromString(t, "text/html");
+      doc.querySelectorAll("article.off").forEach(function(a){
+        var num = (a.querySelector(".num") || {}).textContent || "";
+        var title = (a.querySelector(".title") || {}).textContent || "";
+        var date = (a.querySelector(".date") || {}).textContent || "";
+        docs.push({kind:"記録 No." + num.trim(), cls:"", title:title.trim(), date:date.trim(),
+          text:a.textContent.replace(/\s+/g, " ").trim(), url:recUrl});
+      });
+      runSearch();
+    }).catch(function(){});
+    function norm(s){
+      return String(s || "").toLowerCase()
+        .replace(/[０-９ａ-ｚＡ-Ｚ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xfee0); })
+        .replace(/[\u30a1-\u30f6]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0x60); })
+        .replace(/[\s　・／/]/g, "");
+    }
+    function runSearch(){
+      var q = document.getElementById("q").value.trim();
+      var box = document.getElementById("hits");
+      if (!q) { box.innerHTML = ""; return; }
+      var terms = q.split(/[\s　]+/).filter(Boolean);
+      var hits = docs.filter(function(x){
+        var n = norm(x.text + " " + x.title);
+        return terms.every(function(term){ return n.indexOf(norm(term)) >= 0; });
+      });
+      if (!hits.length) { box.innerHTML = '<div class="hit"><div class="snip">見つからなかったよ。別の言葉で探してみてね。</div></div>'; return; }
+      box.innerHTML = hits.map(function(x){
+        var text = x.text, idx = -1;
+        for (var i = 0; i < terms.length; i++) { idx = text.toLowerCase().indexOf(terms[i].toLowerCase()); if (idx >= 0) break; }
+        var snip = idx >= 0 ? text.slice(Math.max(0, idx - 30), idx + 70) : text.slice(0, 100);
+        terms.forEach(function(term){
+          snip = snip.split(term).join("\u0001" + term + "\u0002");
+        });
+        snip = esc(snip).replace(/\u0001/g, "<mark>").replace(/\u0002/g, "</mark>");
+        return '<div class="hit"><span class="kind ' + x.cls + '">' + esc(x.kind) + '</span> <span class="snip">' + esc(x.date) + '</span>'
+          + '<div class="ttl">' + esc(x.title) + '</div><div class="snip">…' + snip + '…</div>'
+          + (x.url ? '<a href="' + esc(x.url) + '">開く →</a>' : '') + '</div>';
+      }).join("");
+    }
+    document.getElementById("q").addEventListener("input", runSearch);
   }).catch(function(){
     document.getElementById("locked").hidden = false;
   });
