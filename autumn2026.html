@@ -3,99 +3,184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026年 秋アニメ投票 結果まとめ | シンOneStep</title>
-<meta name="description" content="シンOneStepの2026年秋アニメ投票で、各作品に投票したメンバーのまとめです（2026年12月28日締め切りの最終結果）">
+<title>2026年 秋アニメ投票 結果｜シンOneStep アニメ投票</title>
 <style>
-* { box-sizing: border-box; }
-body { margin: 0; background: #f4f1ea; color: #1d2420; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; line-height: 1.7; }
-main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
-h1 { font-size: 1.75rem; line-height: 1.4; margin: 0 0 16px; color: #1d2420; }
-.lead { margin: 0 0 32px; font-size: 1rem; }
-.card { background: #fff; border-radius: 8px; padding: 20px; margin: 0 0 16px; }
-.card h2 { font-size: 1.25rem; line-height: 1.4; margin: 0 0 8px; }
-.votes { font-weight: 700; color: #c6752; }
-.voters { margin: 8px 0 0; }
-.back { margin-top: 32px; }
-.back a { color: #1d2420; }
+:root{--ink:#2a2c2b;--muted:#797d78;--paper:#f6f5ef;--card:#fff;--line:#e7e4dc;--green:#467963;--soft:#eaf1e6;--shadow:0 10px 30px rgba(36,54,43,.07)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:15px}
+button{font:inherit}
+.shell{max-width:1000px;margin:0 auto;padding:18px 14px 36px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.03em}
+.mark{width:35px;height:35px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:13px}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:11px;letter-spacing:.13em;text-transform:uppercase;margin-top:1px}
+.portal-link{color:#3d3f3d;font-size:12px;text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:8px 11px}
+.portal-link:hover{background:#f1f2ee}
+.results-head{display:flex;justify-content:space-between;align-items:center;margin:26px 0 20px}
+.results-head h2{font-size:20px;margin:0}
+.season-title{font-size:13px;color:var(--muted);margin:26px 0 6px;font-weight:700;letter-spacing:.05em}
+.ranking-link{border:1px solid var(--green);background:#fff;color:var(--green);border-radius:12px;padding:9px 13px;cursor:pointer;font-size:12px;font-weight:700}
+.ranking-link:hover{background:var(--soft)}
+.result-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 15px;box-shadow:var(--shadow)}
+.stat .stat-label{font-size:11px;color:var(--muted)}
+.stat .stat-value{font-size:24px;font-weight:700;margin-top:2px}
+.stat .stat-value span{font-size:13px;margin-left:4px}
+.result-title{font-size:14px;margin:20px 0 2px}
+.result-hint{font-size:12px;color:var(--muted);margin:0 0 6px}
+.result-item{border-top:1px solid var(--line);padding:11px 0 12px;cursor:pointer}
+.result-top{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:13px}
+.result-top span:last-child{color:var(--green);white-space:nowrap}
+.result-top .arrow{color:var(--muted);transition:transform .2s}
+.result-item.open .arrow{transform:rotate(180deg)}
+.bar{height:6px;border-radius:8px;background:#f0f1ed;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:#7fa58d;border-radius:8px}
+.voters{display:none;flex-wrap:wrap;gap:5px;margin-top:10px}
+.result-item.open .voters{display:flex}
+.voter-chip{background:#f2f5ec;border:1px solid var(--line);border-radius:10px;padding:4px 9px;font-size:11px;color:var(--ink)}
+.rank-row{border-top:1px solid var(--line);padding:10px 0 11px;cursor:pointer}
+.rank-top{display:flex;gap:10px;align-items:baseline}
+.rank-no{width:30px;flex:none;font-weight:700;color:var(--green);font-size:13px}
+.rank-name{flex:1;font-weight:700;font-size:13px;min-width:0}
+.rank-count{color:var(--green);font-weight:700;font-size:13px;white-space:nowrap}
+.rank-count .arrow{color:var(--muted);transition:transform .2s}
+.rank-row.open .arrow{transform:rotate(180deg)}
+.rank-bar{display:flex;gap:10px;align-items:center;margin-top:7px}
+.rank-bar .bar{flex:1;margin-top:0}
+.rank-titles{display:none;flex-wrap:wrap;gap:5px;margin-top:10px}
+.rank-row.open .rank-titles{display:flex}
+.title-chip{background:#f2f5ec;border:1px solid var(--line);border-radius:10px;padding:4px 9px;font-size:11px}
+.page-actions{margin-top:22px}
+.page-actions a{color:var(--green);font-size:13px}
+.hidden{display:none}
+@media(max-width:600px){.results-head{flex-wrap:wrap;gap:10px}}
 </style>
 </head>
 <body>
-<main>
-<h1>2026年 秋アニメ投票 結果まとめ</h1>
-<p class="lead">シンOneStepの2026年秋アニメ投票で、各作品に投票したメンバーのまとめです（2026年12月28日締め切りの最終結果）</p>
-<article class="card"><h2>薬屋のひとりごと 第3期</h2><p class="votes">21票</p><p class="voters">投票者：叶、rihan、かの、たか、ふじ、ぽち、ゆう、ソロ、ヒロ、葉月、あおい、たかと、もきち、ミント、ししどー、ひこまろ、ハシビロコウ、river（リバー）、みーまー症候群、琥珀（こはく）、海煎餅（うみせんべい）</p></article>
-<article class="card"><h2>魔法騎士レイアース</h2><p class="votes">15票</p><p class="voters">投票者：叶、rihan、かの、たか、ねこ、ゆう、清水、あおい、もきち、ゴロウ、ししどー、戸神紅子、あんちゃん、ひろっしー、ハシビロコウ</p></article>
-<article class="card"><h2>氷の城壁 第2期</h2><p class="votes">10票</p><p class="voters">投票者：ぽ、rihan、あおい、たかと、ミント、くろまめ、そーにん、ひこまろ、あんちゃん、ハシビロコウ</p></article>
-<article class="card"><h2>らんま1/2 第3期</h2><p class="votes">9票</p><p class="voters">投票者：rihan、ねこ、ゆう、あおい、もきち、ししどー、ひろっしー、蒼（あお）、river（リバー）</p></article>
-<article class="card"><h2>生徒会にも穴がある！</h2><p class="votes">8票</p><p class="voters">投票者：rihan、たか、ゆう、そーにん、ひこまろ、犬盛ねこ、あんちゃん、river（リバー）</p></article>
-<article class="card"><h2>FX戦士くるみちゃん</h2><p class="votes">7票</p><p class="voters">投票者：rihan、なむ、ぽち、ゆう、ゴロウ、薩摩和菓子、river（リバー）</p></article>
-<article class="card"><h2>ホタルの嫁入り</h2><p class="votes">6票</p><p class="voters">投票者：叶、rihan、ねこ、ミント、ししどー、あんちゃん</p></article>
-<article class="card"><h2>追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。</h2><p class="votes">6票</p><p class="voters">投票者：rihan、たか、ねこ、ふりす、ミント、ハシビロコウ</p></article>
-<article class="card"><h2>野生のラスボスが現れた！ 第2期</h2><p class="votes">6票</p><p class="voters">投票者：rihan、ねこ、ふりす、ミント、ひこまろ、ハシビロコウ</p></article>
-<article class="card"><h2>どうも、好きな人に惚れ薬を依頼された魔女です。</h2><p class="votes">6票</p><p class="voters">投票者：rihan、ミント、ししどー、ひこまろ、ハシビロコウ、みーまー症候群</p></article>
-<article class="card"><h2>魔法少女育成計画restart</h2><p class="votes">6票</p><p class="voters">投票者：rihan、たか、ゆう、犬盛ねこ、ひろっしー、river（リバー）</p></article>
-<article class="card"><h2>転生貴族、鑑定スキルで成り上がる 第3期</h2><p class="votes">6票</p><p class="voters">投票者：rihan、ねこ、ふりす、ひこまろ、戸神紅子、ハシビロコウ</p></article>
-<article class="card"><h2>凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録</h2><p class="votes">6票</p><p class="voters">投票者：rihan、ふりす、ミント、ハシビロコウ、river（リバー）、みーまー症候群</p></article>
-<article class="card"><h2>生徒会にも穴はある！</h2><p class="votes">6票</p><p class="voters">投票者：rihan、かの、ミント、あんちゃん、ハシビロコウ、river（リバー）</p></article>
-<article class="card"><h2>転生ゴブリンだけど質問ある？</h2><p class="votes">5票</p><p class="voters">投票者：rihan、ふりす、ミント、ひこまろ、ハシビロコウ</p></article>
-<article class="card"><h2>転生したら剣でしたII</h2><p class="votes">5票</p><p class="voters">投票者：rihan、ねこ、ふりす、ひろっしー、river（リバー）</p></article>
-<article class="card"><h2>とある暗部の少女共棲</h2><p class="votes">5票</p><p class="voters">投票者：rihan、たか、あおい、ミント、river（リバー）</p></article>
-<article class="card"><h2>目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい</h2><p class="votes">5票</p><p class="voters">投票者：rihan、ねこ、ミント、ひこまろ、ハシビロコウ</p></article>
-<article class="card"><h2>世界最強の魔女、始めました</h2><p class="votes">5票</p><p class="voters">投票者：rihan、ゆう、ふりす、ミント、ハシビロコウ</p></article>
-<article class="card"><h2>スティール・ボール・ラン ジョジョの奇妙な冒険 2nd &amp; 3rd STAGE</h2><p class="votes">5票</p><p class="voters">投票者：なむ、ぽち、ゆう、くろまめ、ししどー</p></article>
-<article class="card"><h2>フールナイト</h2><p class="votes">4票</p><p class="voters">投票者：叶、なむ、ぽち、ゆう</p></article>
-<article class="card"><h2>千歳くんはラムネ瓶のなか 第2クール</h2><p class="votes">4票</p><p class="voters">投票者：rihan、ねこ、ミント、あんちゃん</p></article>
-<article class="card"><h2>死亡遊戯で飯を食う。</h2><p class="votes">4票</p><p class="voters">投票者：rihan、たか、ゆう、river（リバー）</p></article>
-<article class="card"><h2>獣王武神ダンデヴァイン</h2><p class="votes">4票</p><p class="voters">投票者：rihan、ねこ、ししどー、ハシビロコウ</p></article>
-<article class="card"><h2>#ゾンビさがしてます</h2><p class="votes">4票</p><p class="voters">投票者：rihan、ゆう、ししどー、ひこまろ</p></article>
-<article class="card"><h2>探偵はもう、死んでいる。Season2</h2><p class="votes">4票</p><p class="voters">投票者：rihan、ねこ、ミント、そーにん</p></article>
-<article class="card"><h2>バーテックスフォース</h2><p class="votes">4票</p><p class="voters">投票者：rihan、たか、ひこまろ、ハシビロコウ</p></article>
-<article class="card"><h2>マジカル★エクスプローラー</h2><p class="votes">4票</p><p class="voters">投票者：rihan、ミント、ひこまろ、ハシビロコウ</p></article>
-<article class="card"><h2>弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった</h2><p class="votes">4票</p><p class="voters">投票者：rihan、ししどー、ひこまろ、ハシビロコウ</p></article>
-<article class="card"><h2>追放された転生重騎士はゲーム知識で無双する</h2><p class="votes">4票</p><p class="voters">投票者：rihan、ぽち、ししどー、ハシビロコウ</p></article>
-<article class="card"><h2>ドラゴンボール超 ビルス</h2><p class="votes">4票</p><p class="voters">投票者：たこ、ししどー、戸神紅子、マーちゃん</p></article>
-<article class="card"><h2>東京リベンジャーズ 三天戦争編</h2><p class="votes">4票</p><p class="voters">投票者：ねこ、ゆう、あおい、戸神紅子</p></article>
-<article class="card"><h2>転生した大聖女は、聖女であることをひた隠す</h2><p class="votes">4票</p><p class="voters">投票者：たかと、ふりす、ミント、ハシビロコウ</p></article>
-<article class="card"><h2>アオのハコ Season2</h2><p class="votes">3票</p><p class="voters">投票者：rihan、あおい、ミント</p></article>
-<article class="card"><h2>ダークサモナーとデキている</h2><p class="votes">3票</p><p class="voters">投票者：rihan、ミント、ハシビロコウ</p></article>
-<article class="card"><h2>佐々木とピーちゃん Season2</h2><p class="votes">3票</p><p class="voters">投票者：rihan、ハシビロコウ、river（リバー）</p></article>
-<article class="card"><h2>ガールズ＆パンツァー もっとらぶらぶ作戦です！</h2><p class="votes">3票</p><p class="voters">投票者：rihan、ゴロウ、river（リバー）</p></article>
-<article class="card"><h2>貸した魔力は〖リボ払い〗で強制徴収</h2><p class="votes">3票</p><p class="voters">投票者：rihan、ミント、ハシビロコウ</p></article>
-<article class="card"><h2>名探偵プリキュア！</h2><p class="votes">3票</p><p class="voters">投票者：かの、ししどー、みーまー症候群</p></article>
-<article class="card"><h2>しろたん</h2><p class="votes">3票</p><p class="voters">投票者：ひろ、あおい、あんちゃん</p></article>
-<article class="card"><h2>信者ゼロの女神サマと始める異世界攻略</h2><p class="votes">3票</p><p class="voters">投票者：ふりす、ミント、ハシビロコウ</p></article>
-<article class="card"><h2>朱色の仮面</h2><p class="votes">3票</p><p class="voters">投票者：ミント、ししどー、ハシビロコウ</p></article>
-<article class="card"><h2>仮面ライダーマイス</h2><p class="votes">3票</p><p class="voters">投票者：ししどー、ハシビロコウ、海煎餅（うみせんべい）</p></article>
-<article class="card"><h2>塩対応の佐藤さんが俺にだけ甘い</h2><p class="votes">2票</p><p class="voters">投票者：rihan、犬盛ねこ</p></article>
-<article class="card"><h2>人付き合いが苦手な未亡人の雪女さんと呪いの指輪</h2><p class="votes">2票</p><p class="voters">投票者：rihan、ミント</p></article>
-<article class="card"><h2>夜桜さんちの大作戦 第2期 第2クール</h2><p class="votes">2票</p><p class="voters">投票者：rihan、ねこ</p></article>
-<article class="card"><h2>デモンズ・クレスト</h2><p class="votes">2票</p><p class="voters">投票者：rihan、ねこ</p></article>
-<article class="card"><h2>TANK CHAIR-戦車椅子-</h2><p class="votes">2票</p><p class="voters">投票者：rihan、ハシビロコウ</p></article>
-<article class="card"><h2>彼女の友達</h2><p class="votes">2票</p><p class="voters">投票者：rihan、ミント</p></article>
-<article class="card"><h2>ケロロ軍曹☆</h2><p class="votes">2票</p><p class="voters">投票者：rihan、ハシビロコウ</p></article>
-<article class="card"><h2>ロメリア戦記</h2><p class="votes">2票</p><p class="voters">投票者：ぽち、ハシビロコウ</p></article>
-<article class="card"><h2>帰還者の魔法は特別です 第2期</h2><p class="votes">2票</p><p class="voters">投票者：ふりす、ハシビロコウ</p></article>
-<article class="card"><h2>テムパル～アイテムの力～</h2><p class="votes">2票</p><p class="voters">投票者：ふりす、ハシビロコウ</p></article>
-<article class="card"><h2>角醒ハンター オメガホーン</h2><p class="votes">2票</p><p class="voters">投票者：ししどー、ハシビロコウ</p></article>
-<article class="card"><h2>幻想水滸伝</h2><p class="votes">2票</p><p class="voters">投票者：ししどー、ハシビロコウ</p></article>
-<article class="card"><h2>彼方から</h2><p class="votes">2票</p><p class="voters">投票者：ひこまろ、ハシビロコウ</p></article>
-<article class="card"><h2>DARK MACHINE THE ANIMATION</h2><p class="votes">1票</p><p class="voters">投票者：叶</p></article>
-<article class="card"><h2>わたしの幸せな結婚 特別篇</h2><p class="votes">1票</p><p class="voters">投票者：rihan</p></article>
-<article class="card"><h2>マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす</h2><p class="votes">1票</p><p class="voters">投票者：rihan</p></article>
-<article class="card"><h2>ニンジャラ</h2><p class="votes">1票</p><p class="voters">投票者：ゆう</p></article>
-<article class="card"><h2>「鬼滅の刃」シリーズ全編再放送</h2><p class="votes">1票</p><p class="voters">投票者：ししどー</p></article>
-<article class="card"><h2>アオアシ Season2</h2><p class="votes">1票</p><p class="voters">投票者：ししどー</p></article>
-<article class="card"><h2>傷だらけ聖女より報復をこめて Season2</h2><p class="votes">1票</p><p class="voters">投票者：ししどー</p></article>
-<article class="card"><h2>パンどろぼう</h2><p class="votes">1票</p><p class="voters">投票者：ししどー</p></article>
-<article class="card"><h2>ブルーイ</h2><p class="votes">1票</p><p class="voters">投票者：ししどー</p></article>
-<article class="card"><h2>マロニエ王国の七人の騎士</h2><p class="votes">1票</p><p class="voters">投票者：ししどー</p></article>
-<article class="card"><h2>PSYREN -サイレン-</h2><p class="votes">1票</p><p class="voters">投票者：ハシビロコウ</p></article>
-<article class="card"><h2>超巡！超条先輩</h2><p class="votes">1票</p><p class="voters">投票者：ハシビロコウ</p></article>
-<article class="card"><h2>冰剣の魔術師が世界を統べるⅡ</h2><p class="votes">1票</p><p class="voters">投票者：ハシビロコウ</p></article>
-<article class="card"><h2>ホテル・インヒューマンズ 第2期</h2><p class="votes">1票</p><p class="voters">投票者：river（リバー）</p></article>
-<article class="card"><h2>桃源暗鬼 ～日光・華厳の滝編～</h2><p class="votes">1票</p><p class="voters">投票者：river（リバー）</p></article>
-<article class="card"><h2>名探偵コナン</h2><p class="votes">1票</p><p class="voters">投票者：river（リバー）</p></article>
-<p class="back"><a href="index.html">← ポータルトップに戻る</a></p>
-</main>
+<div class="shell">
+<header class="top">
+<div class="brand"><span class="mark">◉</span><span>シンOneStep アニメ投票<small>WATCH TOGETHER, TALK TOGETHER</small></span></div>
+<a class="portal-link" href="https://shinsuteweb.github.io/shin-onestep-portal/">🐶 ポータルに戻る</a>
+</header>
+<section class="results-page" id="resultsPage">
+<p class="season-title">2026年 秋アニメ投票 結果</p>
+<div class="results-head"><h2>みんなの投票結果</h2><button class="ranking-link" type="button" id="toMembersBtn">メンバー別ランキング</button></div>
+<div class="result-stats">
+<div class="stat"><div class="stat-label">投票したメンバー</div><div class="stat-value"><span id="memberCount">0</span><span>人</span></div></div>
+<div class="stat"><div class="stat-label">投票された作品</div><div class="stat-value"><span id="workCount">0</span><span>作品</span></div></div>
+</div>
+<h3 class="result-title">作品別の投票数</h3>
+<p class="result-hint">作品をタップすると、投票した人の一覧が見られます</p>
+<div id="results"></div>
+</section>
+<section class="results-page hidden" id="membersPage">
+<p class="season-title">2026年 秋アニメ投票 結果</p>
+<div class="results-head"><h2>メンバー別 視聴本数ランキング</h2><button class="ranking-link" type="button" id="toResultsBtn">投票結果へ戻る</button></div>
+<div class="result-stats">
+<div class="stat"><div class="stat-label">投票したメンバー</div><div class="stat-value"><span id="memberCount2">0</span><span>人</span></div></div>
+<div class="stat"><div class="stat-label">ランキング対象</div><div class="stat-value"><span id="rankTargetCount">0</span><span>人</span></div></div>
+</div>
+<h3 class="result-title">視聴本数順</h3>
+<p class="result-hint">名前をタップすると、投票したアニメの一覧が見られます</p>
+<div id="memberRankList"></div>
+<div class="page-actions"><a href="https://shinsuteweb.github.io/shin-onestep-portal/">🐶 ポータルに戻る</a></div>
+</section>
+</div>
+<script>
+const DATA=[
+["薬屋のひとりごと 第3期",["叶","rihan","かの","たか","ふじ","ぽち","ゆう","ソロ","ヒロ","葉月","あおい","たかと","もきち","ミント","ししどー","ひこまろ","ハシビロコウ","river（リバー）","みーまー症候群","琥珀（こはく）","海煎餅（うみせんべい）"]],
+["魔法騎士レイアース",["叶","rihan","かの","たか","ねこ","ゆう","清水","あおい","もきち","ゴロウ","ししどー","戸神紅子","あんちゃん","ひろっしー","ハシビロコウ"]],
+["氷の城壁 第2期",["ぽ","rihan","あおい","たかと","ミント","くろまめ","そーにん","ひこまろ","あんちゃん","ハシビロコウ"]],
+["らんま1/2 第3期",["rihan","ねこ","ゆう","あおい","もきち","ししどー","ひろっしー","蒼（あお）","river（リバー）"]],
+["生徒会にも穴がある！",["rihan","たか","ゆう","そーにん","ひこまろ","犬盛ねこ","あんちゃん","river（リバー）"]],
+["FX戦士くるみちゃん",["rihan","なむ","ぽち","ゆう","ゴロウ","薩摩和菓子","river（リバー）"]],
+["ホタルの嫁入り",["叶","rihan","ねこ","ミント","ししどー","あんちゃん"]],
+["追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",["rihan","たか","ねこ","ふりす","ミント","ハシビロコウ"]],
+["野生のラスボスが現れた！ 第2期",["rihan","ねこ","ふりす","ミント","ひこまろ","ハシビロコウ"]],
+["どうも、好きな人に惚れ薬を依頼された魔女です。",["rihan","ミント","ししどー","ひこまろ","ハシビロコウ","みーまー症候群"]],
+["魔法少女育成計画restart",["rihan","たか","ゆう","犬盛ねこ","ひろっしー","river（リバー）"]],
+["転生貴族、鑑定スキルで成り上がる 第3期",["rihan","ねこ","ふりす","ひこまろ","戸神紅子","ハシビロコウ"]],
+["凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",["rihan","ふりす","ミント","ハシビロコウ","river（リバー）","みーまー症候群"]],
+["生徒会にも穴はある！",["rihan","かの","ミント","あんちゃん","ハシビロコウ","river（リバー）"]],
+["転生ゴブリンだけど質問ある？",["rihan","ふりす","ミント","ひこまろ","ハシビロコウ"]],
+["転生したら剣でしたII",["rihan","ねこ","ふりす","ひろっしー","river（リバー）"]],
+["とある暗部の少女共棲",["rihan","たか","あおい","ミント","river（リバー）"]],
+["目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",["rihan","ねこ","ミント","ひこまろ","ハシビロコウ"]],
+["世界最強の魔女、始めました",["rihan","ゆう","ふりす","ミント","ハシビロコウ"]],
+["スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE",["なむ","ぽち","ゆう","くろまめ","ししどー"]],
+["フールナイト",["叶","なむ","ぽち","ゆう"]],
+["千歳くんはラムネ瓶のなか 第2クール",["rihan","ねこ","ミント","あんちゃん"]],
+["死亡遊戯で飯を食う。",["rihan","たか","ゆう","river（リバー）"]],
+["獣王武神ダンデヴァイン",["rihan","ねこ","ししどー","ハシビロコウ"]],
+["#ゾンビさがしてます",["rihan","ゆう","ししどー","ひこまろ"]],
+["探偵はもう、死んでいる。Season2",["rihan","ねこ","ミント","そーにん"]],
+["バーテックスフォース",["rihan","たか","ひこまろ","ハシビロコウ"]],
+["マジカル★エクスプローラー",["rihan","ミント","ひこまろ","ハシビロコウ"]],
+["弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",["rihan","ししどー","ひこまろ","ハシビロコウ"]],
+["追放された転生重騎士はゲーム知識で無双する",["rihan","ぽち","ししどー","ハシビロコウ"]],
+["ドラゴンボール超 ビルス",["たこ","ししどー","戸神紅子","マーちゃん"]],
+["東京リベンジャーズ 三天戦争編",["ねこ","ゆう","あおい","戸神紅子"]],
+["転生した大聖女は、聖女であることをひた隠す",["たかと","ふりす","ミント","ハシビロコウ"]],
+["アオのハコ Season2",["rihan","あおい","ミント"]],
+["ダークサモナーとデキている",["rihan","ミント","ハシビロコウ"]],
+["佐々木とピーちゃん Season2",["rihan","ハシビロコウ","river（リバー）"]],
+["ガールズ＆パンツァー もっとらぶらぶ作戦です！",["rihan","ゴロウ","river（リバー）"]],
+["貸した魔力は〖リボ払い〗で強制徴収",["rihan","ミント","ハシビロコウ"]],
+["名探偵プリキュア！",["かの","ししどー","みーまー症候群"]],
+["しろたん",["ひろ","あおい","あんちゃん"]],
+["信者ゼロの女神サマと始める異世界攻略",["ふりす","ミント","ハシビロコウ"]],
+["朱色の仮面",["ミント","ししどー","ハシビロコウ"]],
+["仮面ライダーマイス",["ししどー","ハシビロコウ","海煎餅（うみせんべい）"]],
+["塩対応の佐藤さんが俺にだけ甘い",["rihan","犬盛ねこ"]],
+["人付き合いが苦手な未亡人の雪女さんと呪いの指輪",["rihan","ミント"]],
+["夜桜さんちの大作戦 第2期 第2クール",["rihan","ねこ"]],
+["デモンズ・クレスト",["rihan","ねこ"]],
+["TANK CHAIR-戦車椅子-",["rihan","ハシビロコウ"]],
+["彼女の友達",["rihan","ミント"]],
+["ケロロ軍曹☆",["rihan","ハシビロコウ"]],
+["ロメリア戦記",["ぽち","ハシビロコウ"]],
+["帰還者の魔法は特別です 第2期",["ふりす","ハシビロコウ"]],
+["テムパル～アイテムの力～",["ふりす","ハシビロコウ"]],
+["角醒ハンター オメガホーン",["ししどー","ハシビロコウ"]],
+["幻想水滸伝",["ししどー","ハシビロコウ"]],
+["彼方から",["ひこまろ","ハシビロコウ"]],
+["DARK MACHINE THE ANIMATION",["叶"]],
+["わたしの幸せな結婚 特別篇",["rihan"]],
+["マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",["rihan"]],
+["ニンジャラ",["ゆう"]],
+["「鬼滅の刃」シリーズ全編再放送",["ししどー"]],
+["アオアシ Season2",["ししどー"]],
+["傷だらけ聖女より報復をこめて Season2",["ししどー"]],
+["パンどろぼう",["ししどー"]],
+["ブルーイ",["ししどー"]],
+["マロニエ王国の七人の騎士",["ししどー"]],
+["PSYREN -サイレン-",["ハシビロコウ"]],
+["超巡！超条先輩",["ハシビロコウ"]],
+["冰剣の魔術師が世界を統べるⅡ",["ハシビロコウ"]],
+["ホテル・インヒューマンズ 第2期",["river（リバー）"]],
+["桃源暗鬼 ～日光・華厳の滝編～",["river（リバー）"]],
+["名探偵コナン",["river（リバー）"]]
+];
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const works=DATA.map(([t,v])=>({title:t,voters:[...new Set(v)],count:new Set(v).size})).sort((a,b)=>b.count-a.count);
+const max=Math.max(...works.map(w=>w.count));
+const order=new Map(works.map((w,i)=>[w.title,i]));
+const members=new Map();
+works.forEach(w=>w.voters.forEach(n=>{if(!members.has(n))members.set(n,new Set());members.get(n).add(w.title);}));
+const ranking=[...members.entries()].map(([name,set])=>({name,titles:[...set].sort((a,b)=>order.get(a)-order.get(b)),count:set.size})).sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,"ja"));
+const maxM=Math.max(...ranking.map(m=>m.count));
+document.getElementById("memberCount").textContent=members.size;
+document.getElementById("memberCount2").textContent=members.size;
+document.getElementById("workCount").textContent=works.length;
+document.getElementById("rankTargetCount").textContent=ranking.length;
+document.getElementById("results").innerHTML=works.map(w=>"<div class=\"result-item\"><div class=\"result-top\"><span>"+esc(w.title)+"</span><span>"+w.count+"票 <span class=\"arrow\">▾</span></span></div><div class=\"bar\"><i style=\"width:"+(w.count/max*100).toFixed(1)+"%\"></i></div><div class=\"voters\">"+w.voters.map(n=>"<span class=\"voter-chip\">"+esc(n)+"</span>").join("")+"</div></div>").join("");
+let rank=0,prev=0;
+document.getElementById("memberRankList").innerHTML=ranking.map((m,i)=>{if(m.count!==prev){rank=i+1;prev=m.count;}return "<div class=\"rank-row\"><div class=\"rank-top\"><span class=\"rank-no\">"+rank+"位</span><span class=\"rank-name\">"+esc(m.name)+"</span><span class=\"rank-count\">"+m.count+"本 <span class=\"arrow\">▾</span></span></div><div class=\"rank-bar\"><div class=\"bar\"><i style=\"width:"+(m.count/maxM*100).toFixed(1)+"%\"></i></div></div><div class=\"rank-titles\">"+m.titles.map(t=>"<span class=\"title-chip\">"+esc(t)+"</span>").join("")+"</div></div>";}).join("");
+document.getElementById("results").addEventListener("click",e=>{const it=e.target.closest(".result-item");if(it)it.classList.toggle("open");});
+document.getElementById("memberRankList").addEventListener("click",e=>{const it=e.target.closest(".rank-row");if(it)it.classList.toggle("open");});
+const rp=document.getElementById("resultsPage"),mp=document.getElementById("membersPage");
+document.getElementById("toMembersBtn").addEventListener("click",()=>{rp.classList.add("hidden");mp.classList.remove("hidden");window.scrollTo(0,0);});
+document.getElementById("toResultsBtn").addEventListener("click",()=>{mp.classList.add("hidden");rp.classList.remove("hidden");window.scrollTo(0,0);});
+</script>
 </body>
 </html>
