@@ -1079,3 +1079,4 @@
 </html>
 <script>document.querySelectorAll('ahref').forEach(function(el){var a=document.createElement('a');a.href=el.getAttribute('href');a.textContent=el.textContent;el.replaceWith(a);});</script>
 <script>document.querySelectorAll('a[href="summer2026.html"]').forEach(function(a){a.textContent='2026年 夏アニメ投票 結果まとめ';});document.querySelectorAll('a[href="autumn2026.html"]').forEach(function(a){a.textContent='2026年 秋アニメ投票 結果まとめ';});</script>
+<script>document.querySelectorAll('li').forEach(function(li){var t=li.textContent.trim();if(t.indexOf('夏アニメ投票結果まとめ')>=0){li.innerHTML='<a href="summer2026.html">2026年 夏アニメ投票 結果まとめ</a>';}else if(t.indexOf('秋アニメ投票結果まとめ')>=0){li.innerHTML='<a href="autumn2026.html">2026年 秋アニメ投票 結果まとめ</a>';}});</script>
