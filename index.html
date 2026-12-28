@@ -44,7 +44,7 @@
   button.primary:hover{background:var(--green-dark)}
   button.primary:disabled{opacity:.55;cursor:wait}
   .error{min-height:22px;margin-top:10px;color:#b33;font-size:13px}
-  .menu{display:grid;gap:10px}.vote-group{background:rgba(255,255,255,.6);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:10px}.vote-group-label{font-size:13px;font-weight:800;letter-spacing:.02em}
+  .menu{display:grid;gap:10px}.vote-group{background:rgba(255,255,255,.6);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:10px}.vote-group-label{font-size:13px;font-weight:800;letter-spacing:.02em}.member-group{background:rgba(232,135,58,.10);border:2px solid #e8873a;border-radius:14px;padding:12px;display:grid;gap:10px}.offline-group{background:rgba(58,123,213,.10);border:2px solid #3a7bd5;border-radius:14px;padding:12px;display:grid;gap:10px}.member-group{background:rgba(232,135,58,.10);border:2px solid #e8873a;border-radius:14px;padding:12px;display:grid;gap:10px}.offline-group{background:rgba(58,123,213,.10);border:2px solid #3a7bd5;border-radius:14px;padding:12px;display:grid;gap:10px}
   a.card{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px;color:var(--ink);text-decoration:none;box-shadow:0 8px 24px rgba(36,54,43,.05)}
   a.card:hover{border-color:#b9cfc0;transform:translateY(-1px)}
   a.card .icon{font-size:22px}
@@ -197,16 +197,16 @@
   <!-- メニュー -->
   <section id="menuPanel" hidden>
     <div class="menu">
-      <a class="card" href="https://shinsuteweb.github.io/shin-onestep-profile2/">
+      <div class="member-group"><a class="card" href="https://shinsuteweb.github.io/shin-onestep-profile2/">
         <span class="icon">👥</span>
-        <span><span class="t">メンバー紹介</span><span class="s">自己紹介サイト</span></span>
+        <span><span class="t"></span><span class="s">自己紹介サイト</span></span>
         <span class="arrow">›</span>
-      </a>
-      <a class="card" href="offkai.html">
+      </a></div>
+    <div class="offline-group"><a class="card" href="offkai.html">
         <span class="icon">🎉</span>
         <span><span class="t">オフ会関係</span><span class="s">オフ会の予定と記録</span></span>
         <span class="arrow">›</span>
-      </a>
+      </a></div>
       <div class="vote-group"><div class="vote-group-label">🗳 アニメ投票</div><a class="card" id="winterVoteCard" href="https://shinsuteweb.github.io/shin-onestep-AnimeVote4/">
         <span class="icon">❄️</span>
        <span><span
