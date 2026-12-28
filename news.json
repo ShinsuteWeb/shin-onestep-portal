@@ -1,10 +1,52 @@
 {
  "items": [
   {
+   "work": "鬼滅の刃",
+   "date": "2026-12-28",
+   "text": "フリューからぬーどるストッパーフィギュア「猗窩座・激戦Ver.」が2027年1月第2週よりプライズで順次登場する。",
+   "url": "https://www.toy-people.com/jp/?p=118215"
+  },
+  {
+   "work": "まどか☆マギカ",
+   "date": "2026-12-28",
+   "text": "「Magia Exedra」公式番組「エクセドラ通信#40 新春祭SP」が12月29日20時よりプレミア公開される。",
+   "url": "https://www.gamer.ne.jp/news/202612280017/"
+  },
+  {
+   "work": "呪術廻戦",
+   "date": "2026-12-28",
+   "text": "獄門疆モチーフのボックス型アクスタやポーチなど4アイテムがプレミアムバンダイで予約開始、2027年3月発送予定。",
+   "url": "https://animeanime.jp/article/2026/12/28/106018.html"
+  },
+  {
+   "work": "PSYREN -サイレン-",
+   "date": "2026-12-28",
+   "text": "第11～13話「影虎奪還編」は2027年3月28日に3話一挙放送と発表、追加キャストも解禁された。",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302"
+  },
+  {
+   "work": "忍たま乱太郎",
+   "date": "2026-12-28",
+   "text": "ファミリーマートでコラボ「みんなで忍務はじめの段」が2027年1月5日から開催され、限定グッズなどが展開される。",
+   "url": "https://japan.storm.mg/articles/1194561"
+  },
+  {
    "work": "ちいかわ",
    "date": "2026-12-27",
    "text": "光るアクセサリーピン「ぽわっとも」新作全5種が2027年3月下旬販売予定と発表された。",
    "url": "https://www.oricon.co.jp/article/3480538/"
+  },
+  {
+   "work": "生徒会にも穴はある！",
+   "date": "2026-12-27",
+   "text": "最終話スペシャルED映像の規制解除版が公式YouTubeで、TV放送版が公式Xでそれぞれ公開された。",
+   "url": "https://natalie.mu/comic/news/705109"
+  },
+  {
+   "work": "ハイキュー!!",
+   "date": "2026-12-27",
+   "text": "食玩「ぬいピン付きビスケット」が2027年6月発売、全13種の刺繍バッジ付きと発表された。",
+   "url": "https://news.infoseek.co.jp/article/animeanime_106001/"
   },
   {
    "work": "ホタルの嫁入り",
@@ -13,28 +55,10 @@
    "url": "https://news.denfaminicogamer.jp/news/261226s"
   },
   {
-   "work": "鬼滅の刃",
-   "date": "2026-12-26",
-   "text": "「リラックマ×鬼滅の刃 POP UP SHOP」が2027年1月9日から東京・大阪・福岡で開催される。",
-   "url": "https://beauty.oricon.co.jp/pressrelease/3154090/"
-  },
-  {
-   "work": "生徒会にも穴はある！",
-   "date": "2026-12-26",
-   "text": "エンターグラムが家庭用ゲーム化を発表、対応機種や発売日など詳細は未発表。",
-   "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles"
-  },
-  {
    "work": "とある暗部の少女共棲",
    "date": "2026-12-25",
    "text": "最終話・第11話「麦野沈利」のあらすじと先行カットが公開された。",
    "url": "https://news.yahoo.co.jp/articles/aa09406e253586a5943beca39519e6f35459d36c"
-  },
-  {
-   "work": "まどか☆マギカ",
-   "date": "2026-12-25",
-   "text": "セガNET麻雀MJで劇場版〈ワルプルギスの廻天〉コラボガチャが12月28日から開催と発表。",
-   "url": "https://pl.sega-mj.com/official_view/page?news_id=9856"
   },
   {
    "work": "正反対な君と僕",
@@ -193,22 +217,10 @@
    "url": "https://natalie.mu/comic/news/704307"
   },
   {
-   "work": "呪術廻戦",
-   "date": "2026-12-23",
-   "text": "ジャンプフェスタ2027「死滅回游」グッズの事後通販がTHEキャラで開始された。",
-   "url": "https://www.oricon.co.jp/pressrelease/3149221/"
-  },
-  {
    "work": "ゴールデンカムイ",
    "date": "2026-12-23",
    "text": "ジャンプフェスタ2027販売グッズの事後通販がTHEキャラで開始された。",
    "url": "https://mantan-web.jp/prtimes/article/20261223prt00m200001177a.html"
-  },
-  {
-   "work": "ハイキュー!!",
-   "date": "2026-12-23",
-   "text": "ジャンプフェスタ2027販売グッズの事後通販がTHEキャラで開始された。",
-   "url": "https://ure.pia.co.jp/articles/-/3630634"
   },
   {
    "work": "黒子のバスケ",
@@ -499,12 +511,6 @@
    "url": "https://www.sankei.com/pressrelease/prtimes/DHKBOGFA7JMCDLKF5AXNEZX6OM/"
   },
   {
-   "work": "PSYREN -サイレン-",
-   "date": "2026-12-17",
-   "text": "バウンドマンとのコラボTシャツ2型が2027年1月2日から予約販売される。",
-   "url": "https://mantan-web.jp/prtimes/article/20261217prt00m200001143a.html"
-  },
-  {
    "work": "らんま1/2",
    "date": "2026-12-17",
    "text": "第3期第36話「抱きしめてTONIGHT」のあらすじ・先行場面カット・予告映像が公開された。",
@@ -731,49 +737,7 @@
    "date": "2026-12-08",
    "text": "小野ミチオの音声ギミック付きフィギュアが2027年5月発売、予約受付開始。",
    "url": "https://news.jp/i/1502922016789627246"
-  },
-  {
-   "work": "探偵はもう、死んでいる。Season2",
-   "date": "2026-12-07",
-   "text": "第10話「名探偵は二度誓う」のあらすじと先行カットが公式サイトで公開された。",
-   "url": "https://mangathrill.com/the-detective-is-already-dead-season-2-episode-10/"
-  },
-  {
-   "work": "サンリオ",
-   "date": "2026-12-07",
-   "text": "アベイルでサンリオキャラクターズの新作グッズが12月12日に発売、クマの着ぐるみ姿の3シリーズ。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/679033"
-  },
-  {
-   "work": "東リベ",
-   "date": "2026-12-07",
-   "text": "ゲーム『東京リベンジャーズUNLIMITED』の新CM第3弾放映と「三天戦争編」2章の実装が決定した。",
-   "url": "https://prtimes.jp/main/html/rd/p/000001114.000042572.html"
-  },
-  {
-   "work": "リコリス・リコイル",
-   "date": "2026-12-07",
-   "text": "『スマスロ リコリス・リコイル』のスマホアプリの事前登録が始まり、12月14日に配信予定だ。",
-   "url": "https://news.infoseek.co.jp/article/prtimes_000002029_000002703/"
-  },
-  {
-   "work": "千歳くんはラムネ瓶のなか 第2クール",
-   "date": "2026-12-07",
-   "text": "第22話「あの夏の落とし物」のあらすじと先行カットが公開された。",
-   "url": "https://eeo.today/media/2026/12/07/419453/"
-  },
-  {
-   "work": "ブリーチ",
-   "date": "2026-12-07",
-   "text": "『BLEACH 千年血戦篇』アクリルピョコッテ全6種が登場、ジャンプフェスタ2027で先行販売。",
-   "url": "https://prtimes.jp/main/html/rd/p/000001729.000099047.html"
-  },
-  {
-   "work": "響け！ユーフォニアム",
-   "date": "2026-12-07",
-   "text": "『最終楽章』後編〈つなぐ・つむぐ〉上映が12/25と1/7に開催決定、あすか＆奏のバースデーカードを配布。",
-   "url": "https://anime-eupho.com/news/"
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
