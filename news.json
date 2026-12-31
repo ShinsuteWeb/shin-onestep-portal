@@ -1,10 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-31",
+   "text": "舞台『刀剣乱舞』次回作「巴伝 霞みゆく双つの月影」が2027年6〜7月に東京・大阪・福岡で上演決定した。",
+   "url": "https://enterstage.jp/articles/176064",
+   "work": "刀剣乱舞"
+  },
+  {
    "work": "幻想水滸伝",
    "date": "2026-12-30",
    "text": "舞台「デュナン統一戦争篇」のメインビジュアル第1弾が公開され、ナナミ役・伊藤理々杏ら追加キャストが発表された。",
    "url": "https://natalie.mu/stage/news/705503"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "新番組『ポケットモンスター リサーチ！ピカピカ』初回でリサーチするポケモンがピカチュウと発表された。",
+   "url": "https://news.denfaminicogamer.jp/news/261230a",
+   "work": "ポケモン"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "『PSO2 ニュージェネシス ver.2』で期間限定クエスト「ハッピーサンライズ！'27」追加などのアップデートを実施した。",
+   "url": "https://www.sega.jp/topics/detail/261230_1/",
+   "work": "PSO2"
   },
   {
    "work": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
@@ -49,12 +67,6 @@
    "url": "https://japan.storm.mg/articles/1194561"
   },
   {
-   "work": "ポケモン",
-   "date": "2026-12-28",
-   "text": "1996年発売当時を復刻した「ポケモンキッズ ポケモン30周年記念編」が発売、全11種275円。",
-   "url": "https://www.4gamer.net/games/991/G999106/20261228020/"
-  },
-  {
    "work": "メイドインアビス",
    "date": "2026-12-28",
    "text": "原作電子書籍の年末年始セール開催を発表、11巻無料・1～11巻70％オフ、12月30日から。",
@@ -67,10 +79,10 @@
    "url": "https://www.zaikei.co.jp/releases/3788594/"
   },
   {
-   "work": "ちいかわ",
-   "date": "2026-12-27",
-   "text": "光るアクセサリーピン「ぽわっとも」新作全5種が2027年3月下旬販売予定と発表された。",
-   "url": "https://www.oricon.co.jp/article/3480538/"
+   "date": "2026-12-28",
+   "text": "「ちいかわ」×CITENスペシャルコレクション全6型が、2027年1月8日12時より公式オンラインストアで再販売される。",
+   "url": "https://store.united-arrows.co.jp/ua_columns/news/citen/23813",
+   "work": "ちいかわ"
   },
   {
    "work": "生徒会にも穴はある！",
@@ -163,6 +175,12 @@
    "url": "https://hobby.dengeki.com/news/3277335/"
   },
   {
+   "date": "2026-12-25",
+   "text": "『駅メモ！ Our Rails』で新しいでんこチャームガチャを開催。でんこ5種とデコレーション用チャーム13種が登場した。",
+   "url": "https://our-rails.ekimemo.com/news/3080",
+   "work": "駅メモ"
+  },
+  {
    "work": "転生したら剣でしたII",
    "date": "2026-12-24",
    "text": "TVアニメ第3期の制作決定が発表され、制作決定イラストとCMが公開された。",
@@ -241,6 +259,24 @@
    "url": "https://natalie.mu/comic/news/704472"
   },
   {
+   "date": "2026-12-24",
+   "text": "実写最新作に先駆け特別番組「黄金の伝説を追えッ!!」が12月26日22時よりWOWOWで放送・配信される。",
+   "url": "https://www.asahi.com/and/entertainment/17159975",
+   "work": "ゴールデンカムイ"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "『ペルソナ４ リバイバル』のウィッシュリスト200万突破記念イラストとコスチュームバリエーション映像第2弾を公開した。",
+   "url": "https://www.sega.jp/topics/detail/261224_1/",
+   "work": "ペルソナ"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "完全新作スピンオフ2作品が始動。「きたぬいが来た！」は本日連載開始、「SIDEROS RISING」は2027年1月22日開始。",
+   "url": "https://www.dokidokivisual.com/news/post-95/",
+   "work": "ぼっち・ざ・ろっく"
+  },
+  {
    "work": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
    "date": "2026-12-23",
    "text": "続編「半グレ編」の製作決定が発表され、記念ビジュアルと原作描き下ろしイラストが公開された。",
@@ -271,12 +307,6 @@
    "url": "https://www.oricon.co.jp/pressrelease/3148242/"
   },
   {
-   "work": "ゴールデンカムイ",
-   "date": "2026-12-23",
-   "text": "ジャンプフェスタ2027販売グッズの事後通販がTHEキャラで開始された。",
-   "url": "https://mantan-web.jp/prtimes/article/20261223prt00m200001177a.html"
-  },
-  {
    "work": "黒子のバスケ",
    "date": "2026-12-23",
    "text": "ゲーム『Street Rivals』に新選手「帝光のキセキ 青峰」が参戦する期間限定イベントが開始。",
@@ -287,12 +317,6 @@
    "date": "2026-12-22",
    "text": "『もっとらぶらぶ作戦です！』第12話の場面写真とあらすじが公開された。",
    "url": "https://www.sunrise-world.net/news/news_ttl.php?offset=0&title_id=696"
-  },
-  {
-   "work": "ペルソナ",
-   "date": "2026-12-22",
-   "text": "『ペルソナ5: The Phantom X』にエリザベスが登場するティザー映像が公開された。",
-   "url": "https://news.denfaminicogamer.jp/news/2612222u"
   },
   {
    "work": "魔法少女育成計画restart",
@@ -619,12 +643,6 @@
    "url": "https://www.inside-games.jp/article/2026/12/14/192620.html"
   },
   {
-   "work": "刀剣乱舞",
-   "date": "2026-12-14",
-   "text": "「刀剣乱舞ぱずぎり」で新イベント「絵巻船の大掃除」が12月16日から開催決定。",
-   "url": "https://news.jp/i/1505143142385288051"
-  },
-  {
    "work": "ヤニねこ",
    "date": "2026-12-14",
    "text": "コミックス100万部突破を記念したキャラ人気投票の実施が発表された。",
@@ -635,12 +653,6 @@
    "date": "2026-12-14",
    "text": "第12話「サティスファイ」のあらすじ・先行カット・WEB予告が公開された。",
    "url": "https://news.ponycanyon.co.jp/2026/12/128893"
-  },
-  {
-   "work": "ぼっち・ざ・ろっく",
-   "date": "2026-12-13",
-   "text": "結束バンド約2年半ぶりの新曲シングルが2027年3月17日に発売決定。",
-   "url": "https://www.aniplex.co.jp/news/detail/?id=71895"
   },
   {
    "work": "夜桜さんちの大作戦 第2期 第2クール",
@@ -667,71 +679,11 @@
    "url": "https://moca-news.net/artdisp.php?artid=202612111800a06"
   },
   {
-   "work": "駅メモ",
-   "date": "2026-12-11",
-   "text": "「温泉むすめ」×駅メモ！第6弾コラボが2027年1月8日から開催決定。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000090.000087497.html"
-  },
-  {
    "work": "怪盗ジョーカー",
    "date": "2026-12-11",
    "text": "F:NEXよりノンスケールフィギュアの企画進行中が発表された。",
    "url": "https://figure-times.com/fnex%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%8C%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E5%8C%96/"
-  },
-  {
-   "work": "転生した大聖女は、聖女であることをひた隠す",
-   "date": "2026-12-10",
-   "text": "12月12日放送の第11話のあらすじ・先行場面カットが公開された。",
-   "url": "https://moca-news.net/artdisp.php?artid=202612100800a00"
-  },
-  {
-   "work": "ガンダム",
-   "date": "2026-12-10",
-   "text": "『機動戦士ガンダムSEED FREEDOM』が12月29日にフジテレビ系で地上波初放送決定。",
-   "url": "https://www.oricon.co.jp/news/2498619/full/"
-  },
-  {
-   "work": "ドロヘドロ",
-   "date": "2026-12-10",
-   "text": "ナタリーストアでギョーザ男スクイーズなど新作グッズの予約販売が始まった。",
-   "url": "https://news.denfaminicogamer.jp/news/2612102y"
-  },
-  {
-   "work": "ドラえもん",
-   "date": "2026-12-10",
-   "text": "『映画ドラえもん のび太の蒸気時間車』の予告映像と前売・入場者プレゼント情報が解禁された。",
-   "url": "https://news.mynavi.jp/article/20261210-5524423/"
-  },
-  {
-   "work": "仮面ライダーガヴ",
-   "date": "2026-12-10",
-   "text": "「仮面ライダーガヴ ファイナルステージ」が12月20日20時から東映チャンネルで放送される。",
-   "url": "https://www.hominis.media/category/actor/post17131/?page=1"
-  },
-  {
-   "work": "弱虫ペダル",
-   "date": "2026-12-10",
-   "text": "アニメ1期RIDE.31〜33の場面写ブロマイド全30種がファミマプリントで販売開始。",
-   "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000682266/"
-  },
-  {
-   "work": "龍騎",
-   "date": "2026-12-10",
-   "text": "龍騎ら9ライダーが集合した仮面ライダーシリーズのハッピーバッグ5点セットが12月19日に発売される。",
-   "url": "https://s.inside-games.jp/article/2026/12/10/192404.html"
-  },
-  {
-   "work": "彼女の友達",
-   "date": "2026-12-10",
-   "text": "OceanVeilで英語吹替版が12月18日から配信開始と発表された。",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789"
-  },
-  {
-   "work": "SSSS.GRIDMAN",
-   "date": "2026-12-10",
-   "text": "無料Webゲーム「ファイトラボ」がエクストラデッキ02「SSSS.GRIDMAN」に対応した。",
-   "url": "https://m-78.jp/news/post-8064"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
