@@ -1,10 +1,22 @@
 {
  "items": [
   {
+   "work": "ちいかわ",
+   "date": "2027-01-01",
+   "text": "アプリ『ちいかわぽけっと』で新春2027イベントが1月1日に開始し、新衣装6種やお年玉プレゼントが登場した。",
+   "url": "http://www.excite.co.jp/news/article/pashplus_excite_509800/"
+  },
+  {
    "date": "2026-12-31",
    "text": "舞台『刀剣乱舞』次回作「巴伝 霞みゆく双つの月影」が2027年6〜7月に東京・大阪・福岡で上演決定した。",
    "url": "https://enterstage.jp/articles/176064",
    "work": "刀剣乱舞"
+  },
+  {
+   "work": "カードファイト！ヴァンガード",
+   "date": "2026-12-31",
+   "text": "新作「ベールリフト」の国内配信が1月9日朝8時30分ごろから公式YouTube等で順次開始と発表された。",
+   "url": "https://anihk.com/ja/news/vanguard-veillift-japan-january-streaming-time"
   },
   {
    "work": "幻想水滸伝",
@@ -25,6 +37,12 @@
    "work": "PSO2"
   },
   {
+   "work": "ブルーロック",
+   "date": "2026-12-30",
+   "text": "缶バッジ付きビスケットが発表され、vol.1が2027年4月、vol.2が5月に全国で発売される。",
+   "url": "https://s.animeanime.jp/article/2026/12/30/106071.html"
+  },
+  {
    "work": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
    "date": "2026-12-29",
    "text": "第2クールのPVを公開、逢坂良太ら追加キャスト4名と白上フブキら主題歌も発表された。",
@@ -37,16 +55,22 @@
    "url": "https://premium.gamepedia.jp/hobby/archives/325609"
   },
   {
+   "work": "まどか☆マギカ",
+   "date": "2026-12-29",
+   "text": "『まどドラ』で1月1日から晴着ほむらと巫女いろはのガチャと新春祭2027が開催されると発表された。",
+   "url": "https://www.gamer.ne.jp/news/202612290028/"
+  },
+  {
+   "work": "仮面ライダーガヴ",
+   "date": "2026-12-29",
+   "text": "ミュージカル開幕直前特番が1月3日19時からニコニコ生放送でキャスト生出演により配信決定。",
+   "url": "https://spice.eplus.jp/articles/351639"
+  },
+  {
    "work": "鬼滅の刃",
    "date": "2026-12-28",
    "text": "フリューからぬーどるストッパーフィギュア「猗窩座・激戦Ver.」が2027年1月第2週よりプライズで順次登場する。",
    "url": "https://www.toy-people.com/jp/?p=118215"
-  },
-  {
-   "work": "まどか☆マギカ",
-   "date": "2026-12-28",
-   "text": "「Magia Exedra」公式番組「エクセドラ通信#40 新春祭SP」が12月29日20時よりプレミア公開される。",
-   "url": "https://www.gamer.ne.jp/news/202612280017/"
   },
   {
    "work": "呪術廻戦",
@@ -79,10 +103,22 @@
    "url": "https://www.zaikei.co.jp/releases/3788594/"
   },
   {
+   "work": "攻殻機動隊",
    "date": "2026-12-28",
-   "text": "「ちいかわ」×CITENスペシャルコレクション全6型が、2027年1月8日12時より公式オンラインストアで再販売される。",
-   "url": "https://store.united-arrows.co.jp/ua_columns/news/citen/23813",
-   "work": "ちいかわ"
+   "text": "攻殻機動隊展1周年記念で、12月29日からオンラインストア限定のクリアカード入りポチ袋特典が実施される。",
+   "url": "https://www.bnfw.co.jp/eye/articles/n30393/"
+  },
+  {
+   "work": "名探偵プリキュア！",
+   "date": "2026-12-28",
+   "text": "正月シリーズのプリティ袋が発売、おてだまペア入りでオンライン限定セットも登場した。",
+   "url": "https://store.toei-anim.co.jp/shop/pages/precure_topics20261228.aspx"
+  },
+  {
+   "work": "カグラバチ",
+   "date": "2026-12-28",
+   "text": "原作コミックス最新13巻が12月28日に発売され、発売記念PVの公開と3巻分の無料公開も始まった。",
+   "url": "http://comic.kagurabachi.jp/en/news/1228-01/"
   },
   {
    "work": "生徒会にも穴はある！",
@@ -151,12 +187,6 @@
    "url": "https://www.gamespark.jp/release/prtimes/20261225/339187.html"
   },
   {
-   "work": "ブルーロック",
-   "date": "2026-12-25",
-   "text": "『ブルーロック』×THEキャラCAFEが池袋で2027年1月13日〜26日開催、新作グッズも販売される。",
-   "url": "https://mainichikirei.jp/prtimes/article/20261225prt00m100000936a.html"
-  },
-  {
    "work": "死亡遊戯で飯を食う。",
    "date": "2026-12-25",
    "text": "原作11巻発売に合わせ本編完結記念の99秒PVが公開された。",
@@ -181,6 +211,18 @@
    "work": "駅メモ"
   },
   {
+   "work": "追放された転生重騎士はゲーム知識で無双する",
+   "date": "2026-12-25",
+   "text": "最終話の放送を受け、エルマたちのサンタ姿を描いた描き下ろしクリスマスビジュアルが公開された。",
+   "url": "https://thetv.jp/news/detail/1471207/"
+  },
+  {
+   "work": "葬送のフリーレン",
+   "date": "2026-12-25",
+   "text": "ニコニコ生放送の年末年始企画で、第2期全10話が12月31日17時30分から無料一挙放送されると発表された。",
+   "url": "https://news.denfaminicogamer.jp/news/2612252n"
+  },
+  {
    "work": "転生したら剣でしたII",
    "date": "2026-12-24",
    "text": "TVアニメ第3期の制作決定が発表され、制作決定イラストとCMが公開された。",
@@ -191,12 +233,6 @@
    "date": "2026-12-24",
    "text": "第2期最終回・第27話「解氷」のあらすじと場面写真が公開された。",
    "url": "https://eeo.today/media/2026/12/24/425007/"
-  },
-  {
-   "work": "攻殻機動隊",
-   "date": "2026-12-24",
-   "text": "攻殻機動隊展会場販売商品「名/NA」コラボ商品のEC販売がスタート。",
-   "url": "https://theghostintheshell.jp/products/ghost-and-the-shell-na-new"
   },
   {
    "work": "あんさんぶるスターズ！",
@@ -275,6 +311,18 @@
    "text": "完全新作スピンオフ2作品が始動。「きたぬいが来た！」は本日連載開始、「SIDEROS RISING」は2027年1月22日開始。",
    "url": "https://www.dokidokivisual.com/news/post-95/",
    "work": "ぼっち・ざ・ろっく"
+  },
+  {
+   "work": "風の谷のナウシカ",
+   "date": "2026-12-24",
+   "text": "ジブリパークに王蟲や巨神兵を表現する『風の谷のナウシカ』新施設の基本構想が愛知県から発表された。",
+   "url": "https://natalie.mu/eiga/news/704633"
+  },
+  {
+   "work": "しろたん",
+   "date": "2026-12-24",
+   "text": "サンリオキャラクターズとのコラボハッピーバッグ全2種が、ドン・キホーテ限定で2027年1月1日発売。",
+   "url": "https://www.excite.co.jp/news/article/Inside_193262/"
   },
   {
    "work": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
@@ -419,12 +467,6 @@
    "date": "2026-12-20",
    "text": "劇場版第2弾が2027年冬公開、TVアニメSeason 4が2027年10月放送と発表。",
    "url": "https://www.sankei.com/article/20261220-N3FY6WF4HJM6FN2WYBSV4WR5LI/?outputType=theme_oriconnews"
-  },
-  {
-   "work": "名探偵プリキュア！",
-   "date": "2026-12-20",
-   "text": "感謝祭のグッズ情報と有料配信チケット販売が発表された。",
-   "url": "https://news.mynavi.jp/article/20261220-5571266/"
   },
   {
    "work": "チェンソーマン",
@@ -613,12 +655,6 @@
    "url": "https://theriver.jp/htthd2-us-release-date-changed/"
   },
   {
-   "work": "追放された転生重騎士はゲーム知識で無双する",
-   "date": "2026-12-15",
-   "text": "第25話「悪夢の怪馬」のあらすじと先行カットが公開された。",
-   "url": "https://news.yahoo.co.jp/articles/5664fdc8508d93e3a50fca18b2d55de3f9a20122"
-  },
-  {
    "work": "にじさんじ",
    "date": "2026-12-14",
    "text": "『にじさんじ 8th Anniversary LIVE「CONCERTO」』Blu-rayが2027年3月24日発売決定。",
@@ -671,19 +707,7 @@
    "date": "2026-12-12",
    "text": "全編再放送の遊郭編第2話「遊郭潜入」が12月13日に放送されると案内された。",
    "url": "https://mantan-web.jp/article/20261211dog00m200038000a.html"
-  },
-  {
-   "work": "転生貴族、鑑定スキルで成り上がる 第3期",
-   "date": "2026-12-11",
-   "text": "12月13日放送の第36話のあらすじと先行場面カットが公開された。",
-   "url": "https://moca-news.net/artdisp.php?artid=202612111800a06"
-  },
-  {
-   "work": "怪盗ジョーカー",
-   "date": "2026-12-11",
-   "text": "F:NEXよりノンスケールフィギュアの企画進行中が発表された。",
-   "url": "https://figure-times.com/fnex%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%8C%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E5%8C%96/"
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
